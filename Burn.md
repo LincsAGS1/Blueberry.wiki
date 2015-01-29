@@ -4,6 +4,6 @@ The page should be updated weekly by the Scrum Master, rather than daily as woul
 
 All updates to the wiki relating to the current week's work should be complete before the new Scrum Master takes over (i.e. during the Workshop). At this point it is the responsibility of the new Scrum Master to either accept or reject the maintenance of the entire wiki performed by the previous Scrum Master. In the case of a rejection, the reason should be noted in the new Scrum Masters blog, and the new Scum Master should fix all problems.
 
-# Sprint 1
-# Sprint 2
-Sprint 3
+### Sprint 1
+### Sprint 2
+### Sprint 3
