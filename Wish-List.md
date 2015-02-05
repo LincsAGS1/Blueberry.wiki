@@ -231,6 +231,7 @@ Acceptance Criteria 1 =
 Status =ToDo
 
 
+
 ----------------------------------------------------------------------
 
 
@@ -317,13 +318,85 @@ Estimated Time = 1hr
 Status = ToDo
 
 
-1)	As Jonathan I want to play in an immersive game environment as I like to feel as if I am playing as someone else. (~8 hours)
-2)	As Jonathan I want a gaming experience that offers a great deal of replay-ability, much like the RPG games I enjoy. (~4 hours)
-3)	As Jonathan I want a game that doesn’t have an overly intrusive soundtrack, as I am very particular with what music I listen to and music that is too loud or annoying could dissuade me from playing. (~4 hours)
-4)	As Caryl I want a game that I can play with my friends so that I can have a great time gaming socially. (~4 hours)
-5)	As Caryl I want a game with a colourful cartoon-esque artstyle similar to the Nintendo games I like to play. (~ 8 hours)
-6)	As Caryl I want the game to have sound effects that give audible indications of the on-screen action, as I find this makes games easier to play. (~2 hours)
-7)	As Caryl I want a game with a unique and exciting setting that takes me away from the struggles I face in real life. (~8 hours)
-8)	As Tessa I want a game that offers an alternative input method that doesn’t rely on a controller or other precise hand movements, as this would allow my severely disabled son to play and enjoy himself. (~8 hours)
-9)	As Tessa I want a game with clear and simple instructions on how to play so that my son can pick up the game quickly and easily without getting frustrated. (~1 hour)
-10)	As Tessa I want a game that delivers a rewarding experience so that my son can feel happy with his in-game accomplishments whilst also striving to achieve more. (~2 hours) 
+----------------------------------------------------------------------
+
+**Alex Segal User Stories**
+
+**User Story One**
+
+As Jonathan I want to play in an immersive game environment as I like to feel as if I am playing as someone else. 
+
+Estimated Time = 8 hours
+
+Status = ToDo
+
+**User Story Two**
+
+As Jonathan I want a gaming experience that offers a great deal of replay-ability, much like the RPG games I enjoy. 
+
+Estimated Time = 4 hours
+
+Status = ToDo
+
+**User Story Three**
+
+As Jonathan I want a game that doesn’t have an overly intrusive soundtrack, as I am very particular with what music I listen to and music that is too loud or annoying could dissuade me from playing. 
+
+Estimated Time = 4 hours
+
+Status = ToDo
+
+**User Story Four**
+
+As Caryl I want a game that I can play with my friends so that I can have a great time gaming socially. 
+
+Estimated Time = 4 hours
+
+Status = ToDo
+
+**User Story Five**
+
+As Caryl I want a game with a colourful cartoon-esque artstyle similar to the Nintendo games I like to play. 
+
+Estimated Time = 8 hours
+
+Status = ToDo
+
+**User Story Six**
+
+As Caryl I want the game to have sound effects that give audible indications of the on-screen action, as I find this makes games easier to play. 
+
+Estimated Time = 2 hours
+
+Status = ToDo
+
+**User Story Seven**
+
+As Caryl I want a game with a unique and exciting setting that takes me away from the struggles I face in real life. 
+
+Estimated Time = 8 hours
+
+Status = ToDo
+
+**User Story Eight**
+
+As Tessa I want a game that offers an alternative input method that doesn’t rely on a controller or other precise hand movements, as this would allow my severely disabled son to play and enjoy himself. 
+
+Estimated Time = 8 hours
+
+Status = ToDo
+
+**User Story Nine**
+As Tessa I want a game with clear and simple instructions on how to play so that my son can pick up the game quickly and easily without getting frustrated. 
+
+Estimated Time = 1 hour
+
+Status = ToDo
+
+**User Story Ten**
+
+As Tessa I want a game that delivers a rewarding experience so that my son can feel happy with his in-game accomplishments whilst also striving to achieve more. 
+
+Estimated Time = 2 hours
+
+Status = ToDo 
