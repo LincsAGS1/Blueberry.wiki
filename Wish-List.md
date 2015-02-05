@@ -423,11 +423,15 @@ As Jonathan I would like some form of power pick-ups allowing for more exciting 
 Status = ToDo 
 
 
-Status = ToDo 
-
 User story 4
 
 As Jonathan I want the ability to increase the AI difficulty to game play to cater to skill levels of other players.
+
+User story 5
+
+As Caryl I want a game to have a quirky art style that fits with the Nintendo games I like to play.
+
+Status = ToDo
 
 User story 6
 
