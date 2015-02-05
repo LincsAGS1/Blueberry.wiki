@@ -402,6 +402,8 @@ Estimated Time = 2 hours
 Status = ToDo 
 
 
+Thomas Ellis- User Stories
+
 User story 1
 
 As a Carol I would expect that the game would have multiple resolution settings to cater to the monitor of my preference.
