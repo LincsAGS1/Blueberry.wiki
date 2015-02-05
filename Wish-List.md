@@ -400,3 +400,59 @@ As Tessa I want a game that delivers a rewarding experience so that my son can f
 Estimated Time = 2 hours
 
 Status = ToDo 
+
+
+User story 1
+
+As a Carol I would expect that the game would have multiple resolution settings to cater to the monitor of my preference.
+
+Status = ToDo 
+
+User story 2
+
+As a Carol I would expect that the music for the game suits the theme an asthenic when playing else this could cause confusion or frustration depending of the music. 
+
+Status = ToDo 
+
+User story 3
+
+As Jonathan I would like some form of power pick-ups allowing for more exciting gameplay and adds a bit of randomness to the game.
+
+Status = ToDo 
+
+User story 4
+
+As Jonathan I want a UI system that adds AI to game play to benefit the complexity of the game for different player skill levels.
+
+Status = ToDo 
+
+User story 5
+
+As Jonathan I want the ability to increase the AI difficulty to game play to cater to skill levels of other players.
+
+User story 6
+
+As a Tessa I would expect that the game has options to change the sensitivity of the game so that I won’t have to worry about my motor skills effecting game play.
+
+Status = ToDo 
+
+User story 7
+
+As a Tessa I would expect that setting is available for the player so that they can customise the game to how I want.  
+
+User story 8
+
+As a Carol I would expect that the game works the same for people who are have and do don’t have a disability so that I could play with my friends on an equal playing field 
+
+Status = ToDo 
+
+User story 9
+
+As Carol I want a scoring mechanic so that the game can be played competitively with my friends as well as on my own.
+Status = ToDo 
+
+User story 10
+
+As a Tessa I would expect that the game has co-cooperatively option so that I could play with my son.
+
+Status = ToDo 
