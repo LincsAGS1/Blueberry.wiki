@@ -12,3 +12,109 @@ Story = As a (role), I want (something), so that (benefit)
     * Status = Pending
 ***
 https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+
+----------------------------------------------------------------------
+
+**Jared Pepper - 10 User Stories**
+
+
+**User Story 1**
+
+As a User Interface programmer I want a UI system that is consistent in its graphical design to benefit how aesthetically pleasing the game is to the player.
+
+Estimated Time of Completion: 8 hours
+
+Acceptance Criteria: All UI Systems have the same graphical design. This includes all menus, the high score menu and the pause menu. The design must be consistent and follow the same pattern over all menus.
+
+Status: Do me
+
+**User Story 2**
+
+As a User Interface programmer I want a UI system that adds AI to game play to benefit the complexity of the game for different player skill levels.
+
+Estimated Time of Completion: 4 hours
+
+Acceptance Criteria:  When a functional option is added to allow NPC’s to be added to the game. This involves a simple pair of UI buttons that allows the player to increase/decrease a number on screen displaying how many NPC’s will be added game play.
+
+Status: Do me
+
+**User Story 3**
+
+As a User Interface programmer I want navigation of all menus to be controlled by wheelchair movement to benefit the disability of the player.
+
+Estimated Time of Completion: 4 hours
+
+Acceptance Criteria: All UI menus are controlled by wheelchair. Thus allowing the wheelchair movement to scroll and select buttons on the UI screen.
+
+Status: Do me
+
+**User Story 4**
+
+As a User Interface programmer I want an option that allows the resolution to be changed to benefit people playing the game on different screens.
+
+Estimated Time of Completion: 4 hours
+
+Acceptance Criteria: When a UI system controls the screens resolution. When the resolution of the game can be changed to at least 3 different resolutions.
+
+Status: Do me
+
+**User Story 5**
+
+As a User Interface programmer I want a UI system that allows the player to choose the aesthetic look of their in game character. This will benefit the aesthetic feel of the game.
+
+Estimated Time of Completion: 4 hours.
+
+Acceptance Criteria:  When a reliable system is created to change the appearance of the player character. A similar system that controls the NPC count will be replicated for choosing character appearance (See User Story 2). When this is completed, the user story can be accepted as completed.
+
+Status: Do me
+
+**User Story 6**
+
+As a User Interface programmer I want a UI system that allows players to change the volume levels to benefit a players needs.
+
+Estimated Time of Completion: 2 hours.
+
+Acceptance Criteria:  When a reliable system is created that changes the game volume. This system will involve buttons that increase/decrease the volume of the game.
+
+Status: Do me
+
+**User Story 7**
+
+As a User Interface programmer I want a functional pause menu that will benefit players who want to pause the game.
+
+Estimated Time of Completion: 2 hours.
+
+Acceptance Criteria: When a functional pause menu is created. A menu that pause and freeze the game play and bring up a menu that gives the player the option to continue with the game again or exit it.
+
+Status: Do me
+
+**User Story 8**
+
+As a User Interface programmer I want a high score table which players can view from the main menu. This will benefit how competitive the game can be.
+
+Estimated Time of Completion: 4 hours.
+
+Acceptance Criteria: When a high score table is accessible from the main menu. The table must be able to record the scores players have achieved in game.
+
+Status: Do me
+
+**User Story 9**
+
+As a User Interface programmer I want all UI buttons to work appropriately and link players to the correct in-game scene. This will benefit the games ease of navigation and game flow for the player.
+
+Estimated Time of Completion: 4 hours
+
+Acceptance Criteria: When all buttons have been tested and link players to correct the game screen.
+
+Status: Do me
+
+**User Story 10**
+
+As a User Interface programmer, I want sounds to be attached to buttons, so they play a sound when selected. This will benefit the aesthetics of the game and add an audio aspect to the UI menus.
+
+Estimated Time of Completion: 2 hours.
+
+Acceptance Criteria: When all buttons make a sound when selected.  All buttons must play the correct sound.
+
+Status: Do me
+
