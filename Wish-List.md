@@ -406,29 +406,26 @@ Thomas Ellis- User Stories
 
 User story 1
 
-As a Carol I would expect that the game would have multiple resolution settings to cater to the monitor of my preference.
+As a Caryl I would expect that the game would have multiple resolution settings to cater to the monitor of my preference.
 
 Status = ToDo 
 
 User story 2
 
-As a Carol I would expect that the music for the game suits the theme an asthenic when playing else this could cause confusion or frustration depending of the music. 
+As Caryl I would expect that the music for the game suits the theme an aesthetic when playing, else this could cause confusion or frustration depending of the music. 
 
 Status = ToDo 
 
 User story 3
 
-As Jonathan I would like some form of power pick-ups allowing for more exciting gameplay and adds a bit of randomness to the game.
+As Jonathan I would like some form of power pick-ups allowing for more exciting game play.
+
+Status = ToDo 
+
 
 Status = ToDo 
 
 User story 4
-
-As Jonathan I want a UI system that adds AI to game play to benefit the complexity of the game for different player skill levels.
-
-Status = ToDo 
-
-User story 5
 
 As Jonathan I want the ability to increase the AI difficulty to game play to cater to skill levels of other players.
 
@@ -444,7 +441,7 @@ As a Tessa I would expect that setting is available for the player so that they 
 
 User story 8
 
-As a Carol I would expect that the game works the same for people who are have and do don’t have a disability so that I could play with my friends on an equal playing field 
+As a Caryl I would expect that the game works the same for people who are have and do don’t have a disability so that I could play with my friends on an equal playing field 
 
 Status = ToDo 
 
