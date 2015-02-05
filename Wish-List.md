@@ -122,72 +122,112 @@ Status: ToDo
 **Matts **
 
 **User story One**
+
 As Jonathan I want multiple levels so that the game can be different depending on which level I choose to play.
+
 Estimated Time = 4 Hours
+
 Acceptance Criteria 1 =
+
 Status =ToDo
 
 
 **User story Two**
+
 As Jonathan I want a responsive control system so that I can play the game with my wheelchair.
+
 Estimated Time = 2 Hours
+
 Acceptance Criteria 1 =
+
 Status =ToDo
 
 
 **User story Three**
+
 As Caryl I want a responsive control system so that I can play the game with my friends who are using controllers.
+
 Estimated Time = 2 Hours
+
 Acceptance Criteria 1 =
+
 Status =ToDo
 
 
 **User story Four**
+
 As Caryl I want a high score system so that I can play against my friends, allowing me to see who has gotten the highest score.
+
 Estimated Time = 4 Hours
+
 Acceptance Criteria 1 =
+
 Status =ToDo
 
 
 **User story Five**
+
 As Jonathan I want pickups inside the game so that the overall game play can be advanced making it more complex and fun.
+
 Estimated Time = 8 Hours
+
 Acceptance Criteria 1 =
+
 Status =ToDo
 
 
 **User story Six**
+
 As Tessa I want AI players so that the game can be played without other real players
+
 Estimated Time = 8 Hours
+
 Acceptance Criteria 1 =
+
 Status =ToDo
 
 
 **User story Seven**
+
 As Caryl I want to be able to play on different resolutions so that I can play on different friend’s devices wherever I go.
+
 Estimated Time = 4 Hours
+
 Acceptance Criteria 1 =
+
 Status =ToDo
 
 
 **User story Eight**
+
 As Caryl I want a delay when each character catches the virus so that the game can be easily played, allowing a chance to get away after passing the blueberry.
+
 Estimated Time = 1 Hours
+
 Acceptance Criteria 1 =
+
 Status =ToDo
 
 
 **User story Nine**
+
 As Caryl I want a realistic scoring mechanic so that the game can be fairly played both when playing against AI and friends.
+
 Estimated Time = 2 Hours
+
 Acceptance Criteria 1 =
+
 Status =ToDo
 
 
 **User story Ten**
+
 As Jonathan I want multiple backgrounds so that each level looks differently
+
 Estimated Time = 4 Hours
+
 Acceptance Criteria 1 =
+
 Status =ToDo
 
 
