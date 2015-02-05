@@ -231,57 +231,88 @@ Acceptance Criteria 1 =
 Status =ToDo
 
 
-
+----------------------------------------------------------------------
 
 
 **Connor Slater User Stories**
+
 **User Story 1**
+
 As Jonathan (player) I would like powerups that spice up the gameplay and add a bit of a random element.
+
 Estimated Time = 4hrs
+
 Status = ToDo
 
 **User Story 2**
+
 As Tessa (player), I would like to be able to play with real people, both co-operatively and competitively, so I can play with my disabled son.
+
 Estimated Time = 4hrs
+
 Status = ToDo
 
 **User Story 3**
+
 As Jonathan, I would like a lot of fun music tracks to fit the games fun party theme and keep me entertained.
+
 Estimated Time = 8hrs
+
 Status = ToDo
 
 **User Story 4**
+
 As Caryl, I want to be equal with any non-disabled people playing the game, so I want intuitive and simple Kinect-based controls, which will let me play on an even footing.
+
 Estimated Time = 4hrs
+
 Status = ToDo
 
 **User Story 5**
+
 As Jonathan, I want a scoring system that lets me compare how well I do each time or compared to other people, so that I always have a goal to reach, and let me sate my competitive drive.
+
 Estimated Time = 1hr
+
 Status = ToDo
 
 **User Story 6**
+
 As Caryl, I want a fun, cartoony artstyle that is not graphically intensive, this will let me run the game on my laptop and not be put off by poor graphics.
+
 Estimated Time = 8hrs
+
 Status = ToDo
 
 **User Story 7**
+
 As Jonathan, I want to be able to play against AI without other people if I want to, because it can be hard to for me to get human players to play with, and sometimes I just don’t feel like playing with people, this will let more people play the game as they won’t need multiple people.
+
 Estimated Time = 2hrs
+
 Status = ToDo
 
 **User Story 8**
+
 As Tessa, I want a child-friendly game that I can let me son play with fear of him being badly influenced by a video game.
+
 Estimated Time = 2hrs
+
 Status = ToDo
 
 **User Story 9**
+
 As Tessa, I want a game that is easy and simple to learn, as I am not used to playing video games, this will result in a wider audience being able to play and enjoy the game.
+
 Estimated Time = 2hrs
+
 Status = ToDo
 
 **User Story 10**
+
 As Caryl, I want fair AI that do not have an unfair advantage over me nor do they play like idiots, as these extremes can completely sap the fun out of even a good game, likewise rubber-banding should be kept to a minimum so the game is fair and always fun.
+
 Estimated Time = 1hr
+
 Status = ToDo
 
