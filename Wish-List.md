@@ -231,3 +231,248 @@ Acceptance Criteria 1 =
 Status =ToDo
 
 
+Put all new User Stories here first and format as below.
+
+Any member of the team can add new stories to this page.
+
+***
+Story = As a (role), I want (something), so that (benefit)
+
+    * Estimated Time = [1|2|4|8]hrs
+    * Acceptance Criteria 1 = How do we know the story is done?
+    * Acceptance Criteria 2 = ...
+    * etc...
+    * Status = Pending
+***
+https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+
+----------------------------------------------------------------------
+
+**Jared Pepper - 10 User Stories**
+
+
+**User Story 1**
+
+As a User Interface programmer I want a UI system that is consistent in its graphical design to benefit how aesthetically pleasing the game is to the player.
+
+Estimated Time of Completion: 8 hours
+
+Acceptance Criteria: All UI Systems have the same graphical design. This includes all menus, the high score menu and the pause menu. The design must be consistent and follow the same pattern over all menus.
+
+Status: ToDo
+
+**User Story 2**
+
+As a User Interface programmer I want a UI system that adds AI to game play to benefit the complexity of the game for different player skill levels.
+
+Estimated Time of Completion: 4 hours
+
+Acceptance Criteria:  When a functional option is added to allow NPC’s to be added to the game. This involves a simple pair of UI buttons that allows the player to increase/decrease a number on screen displaying how many NPC’s will be added game play.
+
+Status: ToDo
+
+**User Story 3**
+
+As a User Interface programmer I want navigation of all menus to be controlled by wheelchair movement to benefit the disability of the player.
+
+Estimated Time of Completion: 4 hours
+
+Acceptance Criteria: All UI menus are controlled by wheelchair. Thus allowing the wheelchair movement to scroll and select buttons on the UI screen.
+
+Status: ToDo
+
+**User Story 4**
+
+As a User Interface programmer I want an option that allows the resolution to be changed to benefit people playing the game on different screens.
+
+Estimated Time of Completion: 4 hours
+
+Acceptance Criteria: When a UI system controls the screens resolution. When the resolution of the game can be changed to at least 3 different resolutions.
+
+Status: ToDo
+
+**User Story 5**
+
+As a User Interface programmer I want a UI system that allows the player to choose the aesthetic look of their in game character. This will benefit the aesthetic feel of the game.
+
+Estimated Time of Completion: 4 hours.
+
+Acceptance Criteria:  When a reliable system is created to change the appearance of the player character. A similar system that controls the NPC count will be replicated for choosing character appearance (See User Story 2). When this is completed, the user story can be accepted as completed.
+
+Status: ToDo
+
+**User Story 6**
+
+As a User Interface programmer I want a UI system that allows players to change the volume levels to benefit a players needs.
+
+Estimated Time of Completion: 2 hours.
+
+Acceptance Criteria:  When a reliable system is created that changes the game volume. This system will involve buttons that increase/decrease the volume of the game.
+
+Status: ToDo
+
+**User Story 7**
+
+As a User Interface programmer I want a functional pause menu that will benefit players who want to pause the game.
+
+Estimated Time of Completion: 2 hours.
+
+Acceptance Criteria: When a functional pause menu is created. A menu that pause and freeze the game play and bring up a menu that gives the player the option to continue with the game again or exit it.
+
+Status: ToDo
+
+**User Story 8**
+
+As a User Interface programmer I want a high score table which players can view from the main menu. This will benefit how competitive the game can be.
+
+Estimated Time of Completion: 4 hours.
+
+Acceptance Criteria: When a high score table is accessible from the main menu. The table must be able to record the scores players have achieved in game.
+
+Status: ToDo
+
+**User Story 9**
+
+As a User Interface programmer I want all UI buttons to work appropriately and link players to the correct in-game scene. This will benefit the games ease of navigation and game flow for the player.
+
+Estimated Time of Completion: 4 hours
+
+Acceptance Criteria: When all buttons have been tested and link players to correct the game screen.
+
+Status: ToDo
+
+**User Story 10**
+
+As a User Interface programmer, I want sounds to be attached to buttons, so they play a sound when selected. This will benefit the aesthetics of the game and add an audio aspect to the UI menus.
+
+Estimated Time of Completion: 2 hours.
+
+Acceptance Criteria: When all buttons make a sound when selected.  All buttons must play the correct sound.
+
+Status: ToDo
+
+----------------------------------------------------------------------
+**Matts **
+
+**User story One**
+As Jonathan I want multiple levels so that the game can be different depending on which level I choose to play.
+Estimated Time = 4 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+**User story Two**
+As Jonathan I want a responsive control system so that I can play the game with my wheelchair.
+Estimated Time = 2 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+**User story Three**
+As Caryl I want a responsive control system so that I can play the game with my friends who are using controllers.
+Estimated Time = 2 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+**User story Four**
+As Caryl I want a high score system so that I can play against my friends, allowing me to see who has gotten the highest score.
+Estimated Time = 4 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+**User story Five**
+As Jonathan I want pickups inside the game so that the overall game play can be advanced making it more complex and fun.
+Estimated Time = 8 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+**User story Six**
+As Tessa I want AI players so that the game can be played without other real players
+Estimated Time = 8 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+**User story Seven**
+As Caryl I want to be able to play on different resolutions so that I can play on different friend’s devices wherever I go.
+Estimated Time = 4 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+**User story Eight**
+As Caryl I want a delay when each character catches the virus so that the game can be easily played, allowing a chance to get away after passing the blueberry.
+Estimated Time = 1 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+**User story Nine**
+As Caryl I want a realistic scoring mechanic so that the game can be fairly played both when playing against AI and friends.
+Estimated Time = 2 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+**User story Ten**
+As Jonathan I want multiple backgrounds so that each level looks differently
+Estimated Time = 4 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+
+**Connor Slater User Stories**
+
+*User Story 1*
+As Jonathan (player) I would like powerups that spice up the gameplay and add a bit of a random element.
+Estimated Time = 4hrs
+Status = To Do
+
+*User Story 2*
+As Tessa (player), I would like to be able to play with real people, both co-operatively and competitively, so I can play with my disabled son.
+Estimated Time = 4hrs
+Status = To Do
+
+*User Story 3*
+As Jonathan, I would like a lot of fun music tracks to fit the games fun party theme and keep me entertained.
+Estimated Time = 8hrs
+Status = To Do
+
+*User Story 4*
+As Caryl, I want to be equal with any non-disabled people playing the game, so I want intuitive and simple Kinect-based controls, which will let me play on an even footing.
+Estimated Time = 4hrs
+Status = To Do
+
+*User Story 5*
+As Jonathan, I want a scoring system that lets me compare how well I do each time or compared to other people, so that I always have a goal to reach, and let me sate my competitive drive.
+Estimated Time = 1hr
+Status = To Do
+
+*User Story 6*
+As Caryl, I want a fun, cartoony artstyle that is not graphically intensive, this will let me run the game on my laptop and not be put off by poor graphics.
+Estimated Time = 8hrs
+Status = To Do
+
+*User Story 7*
+As Jonathan, I want to be able to play against AI without other people if I want to, because it can be hard to for me to get human players to play with, and sometimes I just don’t feel like playing with people, this will let more people play the game as they won’t need multiple people.
+Estimated Time = 2hrs
+Status = To Do
+
+*User Story 8*
+As Tessa, I want a child-friendly game that I can let me son play with fear of him being badly influenced by a video game.
+Estimated Time = 2hrs
+Status = To Do
+
+*User Story 9*
+As Tessa, I want a game that is easy and simple to learn, as I am not used to playing video games, this will result in a wider audience being able to play and enjoy the game.
+Estimated Time = 2hrs
+Status = To Do
+
+*User Story 10*
+As Caryl, I want fair AI that do not have an unfair advantage over me nor do they play like idiots, as these extremes can completely sap the fun out of even a good game, likewise rubber-banding should be kept to a minimum so the game is fair and always fun.
+Estimated Time = 1hr
+Status = To Do
