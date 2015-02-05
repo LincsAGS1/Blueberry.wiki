@@ -26,7 +26,7 @@ Estimated Time of Completion: 8 hours
 
 Acceptance Criteria: All UI Systems have the same graphical design. This includes all menus, the high score menu and the pause menu. The design must be consistent and follow the same pattern over all menus.
 
-Status: Do me
+Status: ToDo
 
 **User Story 2**
 
@@ -36,7 +36,7 @@ Estimated Time of Completion: 4 hours
 
 Acceptance Criteria:  When a functional option is added to allow NPC’s to be added to the game. This involves a simple pair of UI buttons that allows the player to increase/decrease a number on screen displaying how many NPC’s will be added game play.
 
-Status: Do me
+Status: ToDo
 
 **User Story 3**
 
@@ -46,7 +46,7 @@ Estimated Time of Completion: 4 hours
 
 Acceptance Criteria: All UI menus are controlled by wheelchair. Thus allowing the wheelchair movement to scroll and select buttons on the UI screen.
 
-Status: Do me
+Status: ToDo
 
 **User Story 4**
 
@@ -56,7 +56,7 @@ Estimated Time of Completion: 4 hours
 
 Acceptance Criteria: When a UI system controls the screens resolution. When the resolution of the game can be changed to at least 3 different resolutions.
 
-Status: Do me
+Status: ToDo
 
 **User Story 5**
 
@@ -66,7 +66,7 @@ Estimated Time of Completion: 4 hours.
 
 Acceptance Criteria:  When a reliable system is created to change the appearance of the player character. A similar system that controls the NPC count will be replicated for choosing character appearance (See User Story 2). When this is completed, the user story can be accepted as completed.
 
-Status: Do me
+Status: ToDo
 
 **User Story 6**
 
@@ -76,7 +76,7 @@ Estimated Time of Completion: 2 hours.
 
 Acceptance Criteria:  When a reliable system is created that changes the game volume. This system will involve buttons that increase/decrease the volume of the game.
 
-Status: Do me
+Status: ToDo
 
 **User Story 7**
 
@@ -86,7 +86,7 @@ Estimated Time of Completion: 2 hours.
 
 Acceptance Criteria: When a functional pause menu is created. A menu that pause and freeze the game play and bring up a menu that gives the player the option to continue with the game again or exit it.
 
-Status: Do me
+Status: ToDo
 
 **User Story 8**
 
@@ -96,7 +96,7 @@ Estimated Time of Completion: 4 hours.
 
 Acceptance Criteria: When a high score table is accessible from the main menu. The table must be able to record the scores players have achieved in game.
 
-Status: Do me
+Status: ToDo
 
 **User Story 9**
 
@@ -106,7 +106,7 @@ Estimated Time of Completion: 4 hours
 
 Acceptance Criteria: When all buttons have been tested and link players to correct the game screen.
 
-Status: Do me
+Status: ToDo
 
 **User Story 10**
 
@@ -116,5 +116,78 @@ Estimated Time of Completion: 2 hours.
 
 Acceptance Criteria: When all buttons make a sound when selected.  All buttons must play the correct sound.
 
-Status: Do me
+Status: ToDo
+
+----------------------------------------------------------------------
+Matts
+
+User story One
+As Jonathan I want multiple levels so that the game can be different depending on which level I choose to play.
+Estimated Time = 4 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+User story Two
+As Jonathan I want a responsive control system so that I can play the game with my wheelchair.
+Estimated Time = 2 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+User story Three
+As Caryl I want a responsive control system so that I can play the game with my friends who are using controllers.
+Estimated Time = 2 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+User story Four
+As Caryl I want a high score system so that I can play against my friends, allowing me to see who has gotten the highest score.
+Estimated Time = 4 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+User story Five
+As Jonathan I want pickups inside the game so that the overall game play can be advanced making it more complex and fun.
+Estimated Time = 8 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+User story Six
+As Tessa I want AI players so that the game can be played without other real players
+Estimated Time = 8 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+User story Seven
+As Caryl I want to be able to play on different resolutions so that I can play on different friend’s devices wherever I go.
+Estimated Time = 4 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+User story Eight
+As Caryl I want a delay when each character catches the virus so that the game can be easily played, allowing a chance to get away after passing the blueberry.
+Estimated Time = 1 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+User story Nine
+As Caryl I want a realistic scoring mechanic so that the game can be fairly played both when playing against AI and friends.
+Estimated Time = 2 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
+
+User story Ten
+As Jonathan I want multiple backgrounds so that each level looks differently
+Estimated Time = 4 Hours
+Acceptance Criteria 1 =
+Status =ToDo
+
 
