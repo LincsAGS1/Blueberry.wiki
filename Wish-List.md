@@ -451,7 +451,7 @@ Status = ToDo
 
 User story 9
 
-As Carol I want a scoring mechanic so that the game can be played competitively with my friends as well as on my own.
+As Caryl I want a scoring mechanic so that the game can be played competitively with my friends as well as on my own.
 Status = ToDo 
 
 User story 10
