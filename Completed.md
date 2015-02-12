@@ -3,3 +3,92 @@ User Stories from any sprint go below once approved by the group
 (i.e. it has been agreed that all acceptance criteria have been met).
 
 Only the Scrum Master should edit this page.
+
+----------------------------------------------------------------------
+
+Story: As Jonathan I want a responsive control system so that I can play the game with my wheelchair.
+
+Estimated Time: 4 Hours
+
+Acceptance Criteria 1: Can play with wheelchair
+
+Acceptance Criteria 2: Player can move around using just the wheelchair
+
+Status: Completed
+
+
+Story: As Caryl I want a responsive control system so that I can play the game with my friends who are using controllers.
+
+Estimated Time: 2 Hours
+
+Acceptance Criteria 1: Game can be played with at least one controller
+
+Acceptance Criteria 2: Menus can be navigated using the controller
+
+Status: Completed
+
+
+Story: As Tessa I want AI players so that the game can be played without other real players
+
+Estimated Time: 2 Hours
+
+Acceptance Criteria 1: Moves towards player
+
+Acceptance Criteria 2: Move away from player
+
+Acceptance Criteria 3: Player has chance of winning
+
+Status: Completed
+
+
+Story: As Jonathan, I would like a lot of fun music tracks to fit the games fun party theme and keep me entertained.
+
+Estimated Time: 2 Hours
+
+Acceptance Criteria 1: Atleast one music track
+
+Acceptance Criteria 2: Music fits theme of overall game
+
+Status: Completed
+
+
+Story: As Jonathan I want pickups inside the game so that the overall game play can be advanced making it more complex and fun. (Sound)
+
+Estimated Time: 4 Hours
+
+Acceptance Criteria 1: All 6 sounds completed
+
+Acceptance Criteria 2: Sound for when powerups expire
+
+Status: Completed
+
+
+Story: As Tessa I want a UI system that allows the player to choose the aesthetic look of their in game character. This will benefit the aesthetic feel of the game.
+
+Estimated Time: 4 Hours
+
+Acceptance Criteria 1: Menu changes player character
+
+Status: Completed
+
+
+Story: As Jonathan I want a UI system that adds AI to game play to benefit the complexity of the game for different player skill levels.
+
+Estimated Time: 4 Hours
+
+Acceptance Criteria 1: Menu activates amount of AI to be used in the game
+
+Status: Completed
+
+
+Story: As Caryl I want a functional pause menu that will benefit players who want to pause the game.
+
+Estimated Time: 2 Hours
+
+Acceptance Criteria 1: Game in background freezes
+
+Acceptance Criteria 2: Menu can be used with a wheelchair
+
+Acceptance Criteria 3: Menu can be activated with a wheelchair
+
+Status: Completed
