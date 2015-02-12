@@ -92,3 +92,27 @@ Acceptance Criteria 2: Menu can be used with a wheelchair
 Acceptance Criteria 3: Menu can be activated with a wheelchair
 
 Status: Completed
+
+
+Story: As Jonathan I want pickups inside the game so that the overall game play can be advanced making it more complex and fun. (Art)
+
+Estimated Time: 4 Hours
+
+Acceptance Criteria 1: All 6 Sprites completed
+
+Acceptance Criteria 2: Fits in with overall theme for game
+
+Status: Completed
+
+
+Story: As Jonathan I want pickups inside the game so that the overall game play can be advanced making it more complex and fun. (Coding)
+
+Estimated Time: 2 Hours
+
+Acceptance Criteria 1: Spawn in
+
+Acceptance Criteria 2: Can be picked up and activate powerup
+
+Acceptance Criteria 3: Removed on pickup
+
+Status: Completed
