@@ -117,3 +117,19 @@ Acceptance Criteria 3: Activate clearing of highscore
 Acceptance Criteria 4: Ability to go back to main menu
 
 Status: ToDo
+
+
+Story : As Caryl I want to be able to pass blueberries to enemies so the game is fun and playable
+
+Estimated Time: 2 Hours
+
+Acceptance Criteria: Blueberry is passed on contact with player.
+
+Status = ToDo
+
+
+Story: As Jonathan I want a health bar so I don't die immediately.
+Estimated Time: 2 Hours
+Acceptance Criteria 1: Health slowly reduces whilst the character is blueberry.
+Acceptance Criteria 2: Player is removed from the game when the players health hits 0.
+Status = ToDo
