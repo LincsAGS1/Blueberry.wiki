@@ -133,3 +133,9 @@ Estimated Time: 2 Hours
 Acceptance Criteria 1: Health slowly reduces whilst the character is blueberry.
 Acceptance Criteria 2: Player is removed from the game when the players health hits 0.
 Status = ToDo
+
+Story: As Jonathan I want a main menu system to navigate through the game options.
+Estimated Time: 4 Hours
+Acceptance Criteria 1: Can access screen resolution.
+Acceptance Criteria 2: Links to Play the game and game options.
+Status = ToDo
