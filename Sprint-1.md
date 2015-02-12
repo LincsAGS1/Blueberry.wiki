@@ -84,7 +84,7 @@ Acceptance Criteria 1: At least two backgrounds completed
 
 Acceptance Criteria 2: Backgrounds fit with overall theme of the game
 
-Status: ToDo
+Status: Tom
 
 
 
