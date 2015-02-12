@@ -22,7 +22,7 @@ Estimated Time: 1 Hour
 
 Acceptance Criteria 1: Actually pauses characters movement for specific time
 
-Status: ToDo
+Status: Matt
 
 
 
@@ -72,7 +72,7 @@ Estimated Time: 8 Hours
 
 Acceptance Criteria 1: Menus can be navigated using a wheelchair
 
-Status: ToDo
+Status: Jared
 
 
 
@@ -100,7 +100,7 @@ Acceptance Criteria 3: Maximum of 10 scores in the file
 
 Acceptance Criteria 4: Ability to clear all highscores
 
-Status: ToDo
+Status: Connor
 
 
 
@@ -116,7 +116,7 @@ Acceptance Criteria 3: Activate clearing of highscore
 
 Acceptance Criteria 4: Ability to go back to main menu
 
-Status: ToDo
+Status: Jared
 
 
 Story : As Caryl I want to be able to pass blueberries to enemies so the game is fun and playable
@@ -125,17 +125,17 @@ Estimated Time: 2 Hours
 
 Acceptance Criteria: Blueberry is passed on contact with player.
 
-Status = ToDo
+Status = Matt
 
 
 Story: As Jonathan I want a health bar so I don't die immediately.
 Estimated Time: 2 Hours
 Acceptance Criteria 1: Health slowly reduces whilst the character is blueberry.
 Acceptance Criteria 2: Player is removed from the game when the players health hits 0.
-Status = ToDo
+Status = Matt
 
 Story: As Jonathan I want a main menu system to navigate through the game options.
 Estimated Time: 4 Hours
 Acceptance Criteria 1: Can access screen resolution.
 Acceptance Criteria 2: Links to Play the game and game options.
-Status = ToDo
+Status = Jared
