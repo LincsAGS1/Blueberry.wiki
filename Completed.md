@@ -23,8 +23,6 @@ Estimated Time: 2 Hours
 
 Acceptance Criteria 1: Game can be played with at least one controller
 
-Acceptance Criteria 2: Menus can be navigated using the controller
-
 Status: Completed
 
 
