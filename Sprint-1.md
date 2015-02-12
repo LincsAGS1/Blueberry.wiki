@@ -16,20 +16,6 @@ Acceptance Criteria:
 Status: ToDo
 
 ----------------------------------------------------------------------
-
-Story: As Jonathan I want pickups inside the game so that the overall game play can be advanced making it more complex and fun. (Coding)
-
-Estimated Time: 2 Hours
-
-Acceptance Criteria 1: Spawn in
-
-Acceptance Criteria 2: Can be picked up and activate powerup
-
-Acceptance Criteria 3: Removed on pickup
-
-Status: Connor
-
-
 Story: As Caryl I want a delay when each character catches the virus so that the game can be easily played, allowing a chance to get away after passing the blueberry.
 
 Estimated Time: 1 Hour
