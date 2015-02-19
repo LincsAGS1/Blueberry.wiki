@@ -136,3 +136,32 @@ Estimated Time: 4 Hours
 Acceptance Criteria 1: Can access screen resolution.
 Acceptance Criteria 2: Links to Game Play  and other game options.
 Status = Jared
+
+
+
+
+Story: As Jonathan I want multiple backgrounds so that each level looks differently
+
+Estimated Time: 4 Hours
+
+Acceptance Criteria 1: At least two backgrounds completed
+
+Acceptance Criteria 2: Backgrounds fit with overall theme of the game
+
+Status: Tom
+
+
+
+Story: As Caryl I want a high score table which players can view from the main menu. This will benefit how competitive the game can be. (Backend)
+
+Estimated Time: 4 Hours
+
+Acceptance Criteria 1: Saves to a local file
+
+Acceptance Criteria 2: Orders scores in file
+
+Acceptance Criteria 3: Maximum of 10 scores in the file
+
+Acceptance Criteria 4: Ability to clear all highscores
+
+Status: Connor
