@@ -20,19 +20,6 @@ Status: ToDo
 
 
 
-Story: As Caryl I want navigation of all menus to be controlled by wheelchair movement to benefit the disability of the player.
-
-Estimated Time: 8 Hours
-
-Acceptance Criteria 1: Menus can be navigated using a wheelchair
-
-Status: Jared
-
-
-
-
-
-
 
 Story: As Caryl I want a high score table which players can view from the main menu. This will benefit how competitive the game can be. (UI)
 
