@@ -2,7 +2,7 @@ Welcome to the Blueberry wiki!
 
 MattM Blog - http://mattmags.blogspot.co.uk/
 
-JarredP Blog - https://jaredpepper.wordpress.com/
+JaredP Blog - https://jaredpepper.wordpress.com/
 
 AlexS Blog - https://wreckageuk.wordpress.com/
 
