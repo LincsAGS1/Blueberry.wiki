@@ -19,11 +19,9 @@ Status: ToDo
 
 
 
-
-
 Story: As Caryl I want a high score table which players can view from the main menu. This will benefit how competitive the game can be. (UI)
 
-Estimated Time: 2 Hours
+Estimated Time: 4 Hours
 
 Acceptance Criteria 1: Display highscores in menu
 
@@ -39,7 +37,7 @@ Status: Jared
 
 Story: As Caryl I want to be be able to see a health bar
 
-Estimated Time: 1 Hours
+Estimated Time: 2 Hours
 
 Acceptance Criteria 1: Visible, working health bar
 
@@ -65,3 +63,42 @@ Acceptance Criteria 1: All artwork/sprites is attached to object place-holders i
 Status: Alex
 
 -----------------------------
+
+Story: As Caryl I want to play a well thought out, collaborated game that works how it was intended too.
+
+Estimated Time: 4 hours
+
+Acceptance Criteria 1: All features are collaborated together from all group members and work with each other correctly.
+
+Status: Matt
+
+-----------------------------
+
+Story: As Caryl I want a diverse amount of power-ups to collect in game
+
+Estimated Time: 4 hours
+
+Acceptance Criteria 1: At least 4 power-ups in game, that does different things
+
+Status: Connor
+
+------------------------------
+
+Story: As Jonothan I to be able to hear loads of music themes.
+
+Estimated Time: 2 hours
+
+Acceptance Criteria 1: There is more than one music theme in the game.
+
+Status: Tom
+
+------------------------------
+
+Story: As Jonathan I music sounds for all power-ups.
+
+Estimated Time: 2 hours
+
+Acceptance Criteria 1: A sound is played when a power-up is collected. There is a different sound for each power-up
+
+Status: Tom
+
