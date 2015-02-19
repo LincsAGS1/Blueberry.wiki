@@ -214,3 +214,13 @@ Acceptance Criteria 1: Fits with overall game theme
 Acceptance Criteria 2: All 8 sounds effects done
 
 Status: Tom
+
+
+Story: As Caryl I want navigation of all menus to be controlled by wheelchair movement to benefit the disability of the player.
+
+Estimated Time: 8 Hours
+
+Acceptance Criteria 1: Menus can be navigated using a wheelchair
+
+Status: Jared
+
