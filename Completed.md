@@ -165,3 +165,52 @@ Acceptance Criteria 3: Maximum of 10 scores in the file
 Acceptance Criteria 4: Ability to clear all highscores
 
 Status: Connor
+
+
+Story: As Caryl I want a delay when each character catches the virus so that the game can be easily played, allowing a chance to get away after passing the blueberry.
+
+Estimated Time: 1 Hour
+
+Acceptance Criteria 1: Actually pauses characters movement for specific time
+
+Status: Matt
+
+
+
+Story: As Caryl I want a scoring mechanic so that the game can be played competitively with my friends as well as on my own.
+
+Estimated Time: 1 Hour
+
+Acceptance Criteria 1: Score added for length of time
+
+Acceptance Criteria 2: Score added when enemy player turns into blueberry
+
+Acceptance Criteria 3: Score multiplied when enemy ai turns into blueberry
+
+Status: Connor
+
+
+
+Story: As Caryl, I want colourful sprites for enemies that will allow me to see the enemies easily
+
+Estimated Time: 8 Hours
+
+Acceptance Criteria 1: Sprites fit with theme
+
+Acceptance Criteria 2: Atleast 4 different sprites done
+
+Acceptance Criteria 3: All 4 directions for each sprite
+
+Status: Alex
+
+
+
+Story: As Caryl I want the game to have sound effects that give audible indications of the on-screen action, as I find this makes games easier to play. 
+
+Estimated Time: 4 Hours
+
+Acceptance Criteria 1: Fits with overall game theme
+
+Acceptance Criteria 2: All 8 sounds effects done
+
+Status: Tom
