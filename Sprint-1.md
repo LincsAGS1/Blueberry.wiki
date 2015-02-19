@@ -137,5 +137,5 @@ Status = Matt
 Story: As Jonathan I want a main menu system to navigate through the game options.
 Estimated Time: 4 Hours
 Acceptance Criteria 1: Can access screen resolution.
-Acceptance Criteria 2: Links to Play the game and game options.
+Acceptance Criteria 2: Links to Game Play  and other game options.
 Status = Jared
