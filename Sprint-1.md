@@ -54,8 +54,3 @@ Acceptance Criteria 1: All artwork/sprites is attached to object place-holders i
 Status: Alex
 
 -----------------------------
-
-Story: 
-Estimated Time: 
-Acceptance Criteria 1: 
-Status: 
