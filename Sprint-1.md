@@ -115,3 +115,14 @@ Acceptance Criteria 1: A sound is played when a power-up is collected. There is 
 
 Status: Tom
 
+------------------------------
+
+Story: As Jonathan I want a variety aesthetic looks of the character to be seen in game play.
+
+Estimated Time: 2 hours
+
+Acceptance Criteria 1: At least 3 different aesthetic appearances are seen in game play.
+Acceptance Criteria 1:These Aesthetic appearances can be selected from the menu.
+
+
+Status: Jared
