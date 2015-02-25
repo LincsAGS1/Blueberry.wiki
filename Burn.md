@@ -6,6 +6,8 @@ All updates to the wiki relating to the current week's work should be complete b
 
 **Sprint 1**
 
+Burn Rate = 20 hours remaining.
+
 **Sprint 2**
 
 **Sprint 3**
