@@ -52,7 +52,7 @@ Status: Alex
 
 Story: As Caryl I want to play a well thought out, collaborated game that works how it was intended too.
 
-Estimated Time: 4 hours
+Estimated Time: 6 hours
 
 Acceptance Criteria 1: All features are collaborated together from all group members and work with each other correctly.
 
