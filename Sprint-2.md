@@ -29,7 +29,7 @@ as Jonathan I would like the AI functionality to be improved so that it works wi
 
 Acceptance Criteria 1: the AI works as intended 
 
-assigned to: Conner
+assigned to: To do
 
 4 hours 
 
