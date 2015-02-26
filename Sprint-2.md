@@ -24,3 +24,54 @@ The Definition of Done:
 (*artifacts in this sense are the result of work, e.g. code or art assets).
 
 ----------------------------------------------------------------------
+
+as Jonathan I would like the AI functionality to be improved so that it works within the game.
+
+Acceptance Criteria 1: the AI works as intended 
+
+assigned to: Conner
+
+4 hours 
+
+Story: As Jonathan I want to be able to hear all created sound.
+
+Estimated Time: 4 hours.
+
+Acceptance Criteria 1: All sound is attached, to pick-ups, buttons and enemies in Unity etc.
+
+Status: Tom
+
+
+Story: As Jonathan I want to be able to see all the sprites in the game.
+
+Estimated Time: 4 hours.
+
+Acceptance Criteria 1: All artwork/sprites is attached to object place-holders in Unity etc.
+
+Status: Alex
+
+Story: As Caryl I want to play a well thought out, collaborated game that works how it was intended too.
+
+Estimated Time: 8 hours
+
+Acceptance Criteria 1: All features are collaborated together from all group members and work with each other correctly.
+
+Status: Conner
+
+Story: As Caryl I want a diverse amount of power-ups to collect in game
+
+Estimated Time: 4 hours
+
+Acceptance Criteria 1: At least 2 power-ups in game, that does different things
+
+Status: Connor
+
+
+Story: As Jonathan I music sounds for all power-ups.
+
+Estimated Time: 2 hours
+
+Acceptance Criteria 1: A sound is played when a power-up is collected. There is a different sound for each power-up
+
+Status: Tom
+
