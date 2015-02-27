@@ -25,6 +25,22 @@ The Definition of Done:
 
 ----------------------------------------------------------------------
 
+
+
+as the client I want little to no menus so that there's little inference with game-play
+
+Estimated time: 4 hours 
+Acceptance Criteria 1: all the menus have been taken out of the game
+
+status to do
+  
+   * Task 1: have a start option or a 5 second count down
+
+   * Acceptance Criteria: There's a short delay so that the player has time to settle before the game starts      estimated time: 2 hours
+
+   * status to do
+
+
 as Jonathan I would like the AI functionality to be improved so that it works within the game.
 
 Acceptance Criteria 1: the AI works as intended 
@@ -32,6 +48,8 @@ Acceptance Criteria 1: the AI works as intended
 assigned to: To do
 
 4 hours 
+
+
 
 Story: As Jonathan I want to be able to hear all created sound.
 
@@ -42,6 +60,7 @@ Acceptance Criteria 1: All sound is attached, to pick-ups, buttons and enemies i
 Status: Tom
 
 
+
 Story: As Jonathan I want to be able to see all the sprites in the game.
 
 Estimated Time: 4 hours.
@@ -49,6 +68,8 @@ Estimated Time: 4 hours.
 Acceptance Criteria 1: All artwork/sprites is attached to object place-holders in Unity etc.
 
 Status: Alex
+
+
 
 Story: As Caryl I want to play a well thought out, collaborated game that works how it was intended too.
 
@@ -58,6 +79,8 @@ Acceptance Criteria 1: All features are collaborated together from all group mem
 
 Status: Conner
 
+
+
 Story: As Caryl I want a diverse amount of power-ups to collect in game
 
 Estimated Time: 4 hours
@@ -65,6 +88,7 @@ Estimated Time: 4 hours
 Acceptance Criteria 1: At least 2 power-ups in game, that does different things
 
 Status: Connor
+
 
 
 Story: As Jonathan I music sounds for all power-ups.
