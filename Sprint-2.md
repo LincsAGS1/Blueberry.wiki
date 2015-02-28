@@ -50,7 +50,6 @@ assigned to: To do
 4 hours 
 
 
-
 Story: As Jonathan I want to be able to hear all created sound.
 
 Estimated Time: 4 hours.
