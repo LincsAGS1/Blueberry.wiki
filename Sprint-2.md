@@ -31,29 +31,31 @@ as the client I want little to no menus so that there's little inference with ga
 
 Estimated time: 4 hours 
 
-Acceptance Criteria 1: all the menus have been taken out of the game
+Acceptance Criteria 1: all the menus have been taken out of the game.
+Acceptance Criteria 2: the game still works with the menus taken out. 
 
-status to do
+Status: to do
   
    * Task 1: have a start option or a 5 second count down
 
    * Acceptance Criteria: There's a short delay so that the player has time to settle before the game starts      estimated time: 2 hours
 
-   * status to do
+   * Status: to do
 
 
 as Jonathan I would like the AI functionality to be improved so that it works within the game.
 
+estimated time: 4 hours 
+
 Acceptance Criteria 1: the AI works as intended 
 
-assigned to: To do
-
-4 hours 
+Status: To do
 
 
-Story: As Jonathan I want to be able to hear all created sound.
 
-Estimated Time: 4 hours.
+Story: As Caryl I want to be able to hear all created sound.
+
+Estimated Time: 4 hours
 
 Acceptance Criteria 1: All sound is attached, to pick-ups, buttons and enemies in Unity etc.
 
@@ -63,7 +65,7 @@ Status: Tom
 
 Story: As Jonathan I want to be able to see all the sprites in the game.
 
-Estimated Time: 4 hours.
+Estimated Time: 4 hours
 
 Acceptance Criteria 1: All artwork/sprites is attached to object place-holders in Unity etc.
 
@@ -90,6 +92,14 @@ Acceptance Criteria 1: At least 2 power-ups in game, that does different things
 Status: Connor
 
 
+Story: As Jonathan I'd like the AI to be challenging to give a more greater feeling of game play
+
+Estimated Time: 4 hours
+
+Acceptance Criteria 1: more advanced AI from the work stage
+
+Status: To do
+
 
 Story: As Jonathan I music sounds for all power-ups.
 
@@ -99,3 +109,30 @@ Acceptance Criteria 1: A sound is played when a power-up is collected. There is 
 
 Status: Tom
 
+
+As Tess I would like working local co-optional feature so that I can play with my son
+
+Estimated Time: 4 hours
+
+Acceptance Criteria 1: Include a working co-optional feature within the game 
+Acceptance Criteria 2: 2nd Player is controlled by the 2nd controller  
+
+Status: To do
+
+* Task 1: Update function to allow for the game to detect if another controller is plugged in
+  
+   Estimated Time: 2 hours
+
+   Acceptance Criteria: game to detects if another controller is plugged in
+
+* Task 2: Only spawn and have the co-optional feature if another controller has been detected
+
+   Estimated Time: 2 hours
+
+   * Acceptance Criteria 1: The game spawns 2nd player if controller has been detected
+   * Acceptance Criteria 2:  Player 2 is only controlled by the  The 2nd controller
+    
+   * Status: To do
+
+
+  
