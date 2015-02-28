@@ -37,8 +37,9 @@ Acceptance Criteria 2: the game still works with the menus taken out.
 Status: to do
   
    * Task 1: have a start option or a 5 second count down
+   * Estimated time: 2 hours
 
-   * Acceptance Criteria: There's a short delay so that the player has time to settle before the game starts      estimated time: 2 hours
+   * Acceptance Criteria: There's a short delay so that the player has time to settle before the game starts      
 
    * Status: to do
 
@@ -121,13 +122,13 @@ Status: To do
 
 * Task 1: Update function to allow for the game to detect if another controller is plugged in
   
-   Estimated Time: 2 hours
+   * Estimated Time: 2 hours
 
-   Acceptance Criteria: game to detects if another controller is plugged in
+   * Acceptance Criteria: game to detects if another controller is plugged in
 
 * Task 2: Only spawn and have the co-optional feature if another controller has been detected
 
-   Estimated Time: 2 hours
+   * Estimated Time: 2 hours
 
    * Acceptance Criteria 1: The game spawns 2nd player if controller has been detected
    * Acceptance Criteria 2:  Player 2 is only controlled by the  The 2nd controller
