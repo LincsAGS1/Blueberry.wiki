@@ -30,6 +30,7 @@ The Definition of Done:
 as the client I want little to no menus so that there's little inference with game-play
 
 Estimated time: 4 hours 
+
 Acceptance Criteria 1: all the menus have been taken out of the game
 
 status to do
