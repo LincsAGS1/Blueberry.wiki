@@ -27,21 +27,31 @@ The Definition of Done:
 
 
 
-as the client I want little to no menus so that there's little inference with game-play
+As Caryl I want to be able to save my high-score so that I can show it off to my friends
 
 Estimated time: 4 hours 
 
+Acceptance Criteria 1: The high-score gets saved into a separate file.
+
+Status: Alex R
+
+ 
+as the client I want little to no menus so that there's little inference with game-play
+
+Estimated time: 1 hour
+
 Acceptance Criteria 1: all the menus have been taken out of the game.
-Acceptance Criteria 2: the game still works with the menus taken out. 
+Acceptance Criteria 2: Game still works
 
-Status: to do
+Status: Alex R
   
-   * Task 1: have a start option or a 5 second count down
-   * Estimated time: 2 hours
+As Tess I what to have a start option or a 5 second count down so that the game doesn't start straight away 
+  
+Estimated time: 2 hours
 
-   * Acceptance Criteria: There's a short delay so that the player has time to settle before the game starts      
+Acceptance Criteria: There's a short delay so that the player has time to settle before the game starts      
 
-   * Status: to do
+Status: Alex R
 
 
 as Jonathan I would like the AI functionality to be improved so that it works within the game.
@@ -83,12 +93,20 @@ Acceptance Criteria 1: All features are collaborated together from all group mem
 Status: Conner
 
 
+Story: As Caryl I want a diverse amount of sprites and Backgrounds to allow for diverse game-play
+
+Acceptance Criteria 1: It's okay and done
+ 
+
+
 
 Story: As Caryl I want a diverse amount of power-ups to collect in game
 
 Estimated Time: 4 hours
 
-Acceptance Criteria 1: At least 2 power-ups in game, that does different things
+Acceptance Criteria 1: At least 7 power-ups in game, that does different effects
+Acceptance Criteria 2: At least 7 power-ups in game, that does different models
+Acceptance Criteria 3: One of the 7 powers up is Hyper-mode
 
 Status: Connor
 
@@ -118,7 +136,7 @@ Estimated Time: 4 hours
 Acceptance Criteria 1: Include a working co-optional feature within the game 
 Acceptance Criteria 2: 2nd Player is controlled by the 2nd controller  
 
-Status: To do
+Status: Alex R
 
 * Task 1: Update function to allow for the game to detect if another controller is plugged in
   
@@ -134,6 +152,19 @@ Status: To do
    * Acceptance Criteria 2:  Player 2 is only controlled by the  The 2nd controller
     
    * Status: To do
+
+
+As Johnathan I want the AI to have separate health bars to indicate who's the biggest threat
+
+Estimated Time: 4 hours
+
+Acceptance Criteria 1: Have working health script
+Acceptance Criteria 2: Health bars are shown
+Acceptance Criteria 3: Fits within screen
+Acceptance Criteria 4: Acceptable UI 
+
+Status: Connor
+
 
 
   
