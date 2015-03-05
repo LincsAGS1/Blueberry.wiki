@@ -310,7 +310,7 @@ Estimated Time: 8 hours
 
 Acceptance Criteria 1: All features are collaborated together from all group members and work with each other correctly.
 
-Status: Conner
+Status:Completed (Conner)
 
 
 As Tess I would like working local co-optional feature so that I can play with my son
@@ -322,4 +322,12 @@ Acceptance Criteria 2: 2nd Player is controlled by the 2nd controller
 
 Status: Completed though task still to do (Alex R)
 
+tory: As Caryl I want all sound to be placed into the project so that they can be at hand when creating the code
 
+Estimated Time: 1 hour
+
+Acceptance Criteria 1: All player sound effects , pick-up effects , buttons effects and music are imported into unity.
+
+time taken: 1 hour
+
+Status: Completed (Tom)
