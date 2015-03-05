@@ -331,3 +331,13 @@ Acceptance Criteria 1: All player sound effects , pick-up effects , buttons effe
 time taken: 1 hour
 
 Status: Completed (Tom)
+
+
+
+as Jonathan I would like the AI functionality to be improved so that it works within the game.
+
+estimated time: 4 hours 
+
+Acceptance Criteria 1: the AI works as intended 
+
+Status: Completed (Conner)
