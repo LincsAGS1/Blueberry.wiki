@@ -260,9 +260,20 @@ Acceptance Criteria 1:These Aesthetic appearances can be selected from the menu.
 
 
 Status: Jared
-------------------------------
-Sprint 2
 
+
+------------------------------
+
+*Sprint 2*
+
+As the client I want little to no menus so that there's little inference with game-play
+
+Estimated time: 1 hour
+
+Acceptance Criteria 1: all the menus have been taken out of the game.
+Acceptance Criteria 2: Game still works
+
+Status:Completed (Alex R)
 
 Story: As Jonathan I want to be able to play on a variety of different levels in order that the game-play stays fresh
 
