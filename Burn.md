@@ -10,8 +10,10 @@ Burn Rate = 20 hours remaining.
 
 **Sprint 2**
 
-Week 1= 44 hours
+Week 1= 80 hours
 
-Week 2 = 4 hours (need more user-stories)
+Week 2 = 40 hours 
+
+Week 3 = 0 hours
 
 **Sprint 3**
