@@ -36,15 +36,6 @@ Acceptance Criteria 1: The high-score gets saved into a separate file.
 Status: Alex R
 
  
-as the client I want little to no menus so that there's little inference with game-play
-
-Estimated time: 1 hour
-
-Acceptance Criteria 1: all the menus have been taken out of the game.
-Acceptance Criteria 2: Game still works
-
-Status: Alex R
-  
 As Tess I what to have a start option or a 5 second count down so that the game doesn't start straight away 
   
 Estimated time: 2 hours
@@ -63,42 +54,10 @@ Acceptance Criteria 1: the AI works as intended
 Status: To do
 
 
-
-Story: As Caryl I want to be able to hear all created sound.
-
-Estimated Time: 4 hours
-
-Acceptance Criteria 1: All sound is attached, to pick-ups, buttons and enemies in Unity etc.
-
-Status: Tom
-
-
-
-Story: As Jonathan I want to be able to see all the sprites in the game.
-
-Estimated Time: 4 hours
-
-Acceptance Criteria 1: All artwork/sprites is attached to object place-holders in Unity etc.
-
-Status: Alex
-
-
-
-Story: As Caryl I want to play a well thought out, collaborated game that works how it was intended too.
-
-Estimated Time: 8 hours
-
-Acceptance Criteria 1: All features are collaborated together from all group members and work with each other correctly.
-
-Status: Conner
-
-
 Story: As Caryl I want a diverse amount of sprites and Backgrounds to allow for diverse game-play
 
 Acceptance Criteria 1: It's okay and done
  
-
-
 
 Story: As Caryl I want a diverse amount of power-ups to collect in game
 
