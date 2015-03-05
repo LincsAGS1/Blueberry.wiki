@@ -45,20 +45,6 @@ Acceptance Criteria: There's a short delay so that the player has time to settle
 Status: Alex R
 
 
-as Jonathan I would like the AI functionality to be improved so that it works within the game.
-
-estimated time: 4 hours 
-
-Acceptance Criteria 1: the AI works as intended 
-
-Status: To do
-
-
-Story: As Caryl I want a diverse amount of sprites and Backgrounds to allow for diverse game-play
-
-Acceptance Criteria 1: It's okay and done
- 
-
 Story: As Caryl I want a diverse amount of power-ups to collect in game
 
 Estimated Time: 4 hours
