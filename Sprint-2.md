@@ -136,7 +136,7 @@ Estimated Time: 4 hours
 Acceptance Criteria 1: Include a working co-optional feature within the game 
 Acceptance Criteria 2: 2nd Player is controlled by the 2nd controller  
 
-Status: Alex R
+Status: Alex R (done)
 
 * Task 1: Update function to allow for the game to detect if another controller is plugged in
   
@@ -166,5 +166,18 @@ Acceptance Criteria 4: Acceptable UI
 Status: Connor
 
 
+Story: As Jonathan I want to be able to play on a variety of different levels in order that the gameplay stays fresh
+
+Estimated time: 4 hours (took ~5 hours)
+Acceptance criteria 1: Design a selection of objects that can be used to build four different level environments
+Acceptance criteria 2: Create backgrounds for four different levels 
+
+
+
+Story: As Caryl I want a visually distinct player sprite so that I can easily identify my character in game
+
+Estimated time: 1 hour
+Acceptance criteria 1: Create a player sprite that is aesthetically different to the others in the game
+Acceptance criteria 2: Must fit with the 'toy' theme of the game
 
   
