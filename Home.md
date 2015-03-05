@@ -8,4 +8,4 @@ TomE Blog - https://thomasellisblog.wordpress.com/
 
 AlexR Blog - https://alexrimes93.wordpress.com/ 
 
-ConnerW Blog = hhts://adventuresingamedevelopment.wordpress.com/  
+ConnerW Blog - https://adventuresingamedevelopment.wordpress.com/  
