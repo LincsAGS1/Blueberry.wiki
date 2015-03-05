@@ -290,3 +290,34 @@ Acceptance criteria 1: Create a player sprite that is aesthetically different to
 Acceptance criteria 2: Must fit with the 'toy' theme of the game
 
 Status: Completed (Alex S)
+
+
+Story: As Caryl I want to be able to hear in game sounds so the the player can tell when their taking damage
+
+Estimated Time: 4 hours
+
+Acceptance Criteria 1: the code works 
+
+Acceptance Criteria 2: All player sound effects play when the player health gets to certain key points.
+
+Status: Completed Tom
+
+
+
+Story: As Caryl I want to play a well thought out, collaborated game that works how it was intended too.
+
+Estimated Time: 8 hours
+
+Acceptance Criteria 1: All features are collaborated together from all group members and work with each other correctly.
+
+Status: Conner
+
+
+As Tess I would like working local co-optional feature so that I can play with my son
+
+Estimated Time: 4 hours
+
+Acceptance Criteria 1: Include a working co-optional feature within the game 
+Acceptance Criteria 2: 2nd Player is controlled by the 2nd controller  
+
+Status: Completed though task still to do (Alex R)
