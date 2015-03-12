@@ -61,33 +61,33 @@ User Story: As Carol I want the game's levels to have random generation so that 
 
 Tasks:  
   	Task 1: Bedroom Generation  
-    		**Assessment Criteria 1: The obstacles should generate in random positions around the room.  
-**     		Assessment Criteria 2: The obstacles should be generated in positions that make sense in the room relative to one another.  
+    		*Assessment Criteria 1: The obstacles should generate in random positions around the room.  
+*    		Assessment Criteria 2: The obstacles should be generated in positions that make sense in the room relative to one another.  
 *     		Assessment Criteria 3: The player(s) should generate in the level in free positions.  
 *     		Assessment Criteria 4: The AI should also generate in the level in free positions.  
 *     		Estimated Time: 4hrs  
 *     		Status: Accepted  
   	Task 2: Living Room Generation  
-    		Assessment Criteria 1: The obstacles should generate in random positions around the room.  
-    		Assessment Criteria 2: The obstacles should be generated in positions that make sense in the room relative to one another.  
-    		Assessment Criteria 3: The player(s) should generate in the level in free positions.  
-   		Assessment Criteria 4: The AI should also generate in the level in free positions.  
-    		Status: Pending  
+    		* Assessment Criteria 1: The obstacles should generate in random positions around the room.  
+*     		Assessment Criteria 2: The obstacles should be generated in positions that make sense in the room relative to one another.  
+*     		Assessment Criteria 3: The player(s) should generate in the level in free positions.  
+*    		Assessment Criteria 4: The AI should also generate in the level in free positions.  
+* Estimated Time: 4hrs
+*     		Status: Pending  
   	Task 3: Kitchen Generation  
-    		Estimated Time: 4hrs  
-    		Assessment Criteria 1: The obstacles should generate in random positions around the room.  
-    		Assessment Criteria 2: The obstacles should be generated in positions that make sense in the room relative to one another.  
-    		Assessment Criteria 3: The player(s) should generate in the level in free positions.  
-    		Assessment Criteria 4: The AI should also generate in the level in free positions.  
-    		Estimated Time: 4hrs  
-    		Status: Pending  
+    		Assessment * Criteria 1: The obstacles should generate in random positions around the room.  
+*     		Assessment Criteria 2: The obstacles should be generated in positions that make sense in the room relative to one another.  
+*     		Assessment Criteria 3: The player(s) should generate in the level in free positions.  
+*     		Assessment Criteria 4: The AI should also generate in the level in free positions.  
+*     		Estimated Time: 4hrs  
+*     		Status: Pending  
   	Task 4: Garden Generation  
-    		Assessment Criteria 1: The obstacles should generate in random positions around the room.  
-    		Assessment Criteria 2: The obstacles should be generated in positions that make sense in the room relative to one another.  
-    		Assessment Criteria 3: The player(s) should generate in the level in free positions.  
-    		Assessment Criteria 4: The AI should also generate in the level in free positions.  
-    		Estimated Time: 4hrs  
-    		Status: Pending  
+    		Assessment*  Criteria 1: The obstacles should generate in random positions around the room.  
+*     		Assessment Criteria 2: The obstacles should be generated in positions that make sense in the room relative to one another.  
+*     		Assessment Criteria 3: The player(s) should generate in the level in free positions.  
+*     		Assessment Criteria 4: The AI should also generate in the level in free positions.  
+*     		Estimated Time: 4hrs  
+*     		Status: Pending  
 
 ---
 
