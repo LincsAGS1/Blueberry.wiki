@@ -55,6 +55,41 @@ Acceptance Criteria 3: One of the 7 powers up is Hyper-mode
 
 Status: Connor
 
+---
+
+User Story: As Carol I want the game's levels to have random generation so that the gameplay experience is not identical each time.
+
+Tasks:
+	Task 1: Bedroom Generation
+		Assessment Criteria 1: The obstacles should generate in random positions around the room.
+		Assessment Criteria 2: The obstacles should be generated in positions that make sense in the room relative to one another.
+		Assessment Criteria 3: The player(s) should generate in the level in free positions.
+		Assessment Criteria 4: The AI should also generate in the level in free positions.
+		Estimated Time: 4hrs
+		Status: Accepted
+	Task 2: Living Room Generation
+		Assessment Criteria 1: The obstacles should generate in random positions around the room.
+		Assessment Criteria 2: The obstacles should be generated in positions that make sense in the room relative to one another.
+		Assessment Criteria 3: The player(s) should generate in the level in free positions.
+		Assessment Criteria 4: The AI should also generate in the level in free positions.
+		Status: Pending
+	Task 3: Kitchen Generation
+		Estimated Time: 4hrs
+		Assessment Criteria 1: The obstacles should generate in random positions around the room.
+		Assessment Criteria 2: The obstacles should be generated in positions that make sense in the room relative to one another.
+		Assessment Criteria 3: The player(s) should generate in the level in free positions.
+		Assessment Criteria 4: The AI should also generate in the level in free positions.
+		Estimated Time: 4hrs
+		Status: Pending
+	Task 4: Garden Generation
+		Assessment Criteria 1: The obstacles should generate in random positions around the room.
+		Assessment Criteria 2: The obstacles should be generated in positions that make sense in the room relative to one another.
+		Assessment Criteria 3: The player(s) should generate in the level in free positions.
+		Assessment Criteria 4: The AI should also generate in the level in free positions.
+		Estimated Time: 4hrs
+		Status: Pending
+
+---
 
 Story: As Jonathan I'd like the AI to be challenging to give a more greater feeling of game play
 
