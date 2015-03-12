@@ -143,9 +143,15 @@ Acceptance Criteria 2: Health bars are shown
 Acceptance Criteria 3: Fits within screen
 Acceptance Criteria 4: Acceptable UI 
 
-Status: Connor
+Status: Tom
 
+As the developer I want the project updated so that the game work when everything gets pulled into one
+Estimated Time: 4 hours 
 
+Acceptance Criteria 1: merge the work so far within github
+Acceptance Criteria 2: the game still works after merging
+
+status: Connor
 
 
   
