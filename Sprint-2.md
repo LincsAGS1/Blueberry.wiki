@@ -94,22 +94,7 @@ Task 4: Garden Generation
 
 ---
 
-Story: As Jonathan I'd like the AI to be challenging to give a more greater feeling of game play
 
-Estimated Time: 4 hours
-
-Acceptance Criteria 1: more advanced AI from the work stage
-
-Status: To do
-
-
-Story: As Jonathan I music sounds for all power-ups.
-
-Estimated Time: 2 hours
-
-Acceptance Criteria 1: A sound is played when a power-up is collected. There is a different sound for each power-up
-
-Status: Tom
 
 
 As Tess I would like working local co-optional feature so that I can play with my son
@@ -146,7 +131,7 @@ Acceptance Criteria 2: Health bars are shown
 Acceptance Criteria 3: Fits within screen
 Acceptance Criteria 4: Acceptable UI 
 
-Status: Tom
+Status: connor
 
 As the developer I want the project updated so that the game work when everything gets pulled into one
 Estimated Time: 4 hours 
