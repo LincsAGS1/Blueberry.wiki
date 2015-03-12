@@ -351,3 +351,98 @@ Estimated Time: 4 hours
 Acceptance Criteria 1: more advanced AI from the work stage
 
 Status: Completed (Conner)
+
+
+As the developer I want the project updated so that the game work when everything gets pulled into one Estimated Time: 4 hours
+
+Acceptance Criteria 1: merge the work so far within github
+
+Acceptance Criteria 2: the game still works after merging
+
+status: Completed (Connor)
+
+
+As Johnathan I want the AI to have separate health bars to indicate who’s the biggest threat
+
+Estimated Time: 4 h
+
+Acceptance Criteria 1: Have working health script
+
+Acceptance Criteria 2: Health bars are shown
+
+Acceptance Criteria 3: Fits within screen
+
+Acceptance Criteria 4: Acceptable UI
+
+status: Completed (Connor)
+
+
+
+Story: As Jonathan I want overlays that display important information such as health, score and time so that I can easily see vital statistics at all times
+
+Estimated time: 1 hour
+Acceptance criteria 1: Overlay is big enough that information is clearly displayed, and small enough that it doesn’t cover a massive portion of the screen
+Acceptance criteria 2: Fits with the aesthetic of the game
+Acceptance criteria 3: Determine the most appropriate font to use across the game
+
+Status: Completed (Alex S)
+
+
+Story: As Caryl I want an attractive and inviting splash screen as it will make the game appear more professional
+
+Estimated time: 1 hour
+Acceptance criteria 1: Splash screen fits with the theme of the game
+Acceptance criteria 2: Features an appropriate logo
+
+Status: Completed (Alex S)
+
+Story: As Caryl I want the wide range of powerups to aesthetically fit with the rest of the game
+ Estimated time: 2 hours
+Acceptance criteria 1: All powerups are roughly the same size
+Acceptance criteria 2: All powerups are visually appropriate
+Acceptance criteria 3: Add new powerups and select the best choices from original ones
+
+Status: Completed (Alex S)
+
+As Caryl I want to be able to save my high-score so that I can show it off to my friends
+
+Estimated time: 4 hours
+
+Acceptance Criteria 1: The high-score gets saved into a separate file.
+
+Status: Completed (Alex R)
+
+
+Story: As the developer I want to have a sound effect for any new implemented power up to add to the game play. 
+
+Estimated Time: 1 hour
+
+Acceptance Criteria 1: added sound effect for new implemented power ups
+
+Time taken: 1 hour
+
+Status: Completed (Tom)
+
+Story: As Caryl I want to be able to hear game sounds for when I win, beat a highscore and lose to give me a more competitive feeling
+
+Estimated Time: 4 hours
+
+Acceptance Criteria 1: A sound for when the player would win/beat the game 
+
+Acceptance Criteria 2: A sound for when he player would loose
+
+Acceptance Criteria 3: A sound for when he player beat/make an high score
+
+Time taken: 3 hours
+
+Status: Completed (Tom)
+
+story: As Johnathan I want a more fleshed out music selection to cater to different  music tastes 
+
+Estimated Time: 4 hours
+
+Acceptance Criteria 1: at least one more music track made
+
+Time taken: 2 and a half hours 
+
+Status: Completed (Tom)
