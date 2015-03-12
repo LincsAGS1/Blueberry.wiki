@@ -152,5 +152,31 @@ status: Tom
 
 
 
+Story: As Jonathan I want overlays that display important information such as health, score and time so that I can easily see vital statistics at all times
 
+Estimated time: 1 hour
+
+Acceptance criteria 1: Overlay is big enough that information is clearly displayed, and small enough that it doesn’t cover a massive portion of the screen
+Acceptance criteria 2: Fits with the aesthetic of the game
+Acceptance criteria 3: Determine the most appropriate font to use across the game
+
+status: Alex s
+
+Story: As Caryl I want an attractive and inviting splash screen as it will make the game appear more professional
+
+Estimated time: 1 hour
+Acceptance criteria 1: Splash screen fits with the theme of the game
+Acceptance criteria 2: Features an appropriate logo
+
+status: Alex s
+
+Story: As Caryl I want the wide range of powerups to aesthetically fit with the rest of the game
+
+Estimated time: 2 hours
+
+Acceptance criteria 1: All powerups are roughly the same size
+Acceptance criteria 2: All powerups are visually appropriate
+Acceptance criteria 3: Add new powerups and select the best choices from original ones
+
+status: Alex s
   
