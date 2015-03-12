@@ -341,3 +341,13 @@ estimated time: 4 hours
 Acceptance Criteria 1: the AI works as intended 
 
 Status: Completed (Conner)
+
+
+
+Story: As Jonathan I'd like the AI to be challenging to give a more greater feeling of game play
+
+Estimated Time: 4 hours
+
+Acceptance Criteria 1: more advanced AI from the work stage
+
+Status: Completed (Conner)
