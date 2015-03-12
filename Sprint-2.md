@@ -131,7 +131,7 @@ Acceptance Criteria 2: Health bars are shown
 Acceptance Criteria 3: Fits within screen
 Acceptance Criteria 4: Acceptable UI 
 
-Status: connor
+Status: Connor
 
 As the developer I want the project updated so that the game work when everything gets pulled into one
 Estimated Time: 4 hours 
@@ -140,6 +140,17 @@ Acceptance Criteria 1: merge the work so far within github
 Acceptance Criteria 2: the game still works after merging
 
 status: Connor
+
+
+As Tess I what to have a screen that pops up for a limited time so that I can be informed of the controls
+Estimated Time: 4 hours 
+
+
+Acceptance Criteria 1: a menu pops up for a limited time
+
+status: Tom
+
+
 
 
   
