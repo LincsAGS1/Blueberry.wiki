@@ -63,6 +63,61 @@ Time: 1hr
 Status: Conner W
 
 ---
+
+User Story 1: As Tess I what to have a start option or a 5 second count down so that the game doesn’t start straight away.
+
+Estimated time: 4 hours
+
+Acceptance Criteria 1: There’s a short delay so that the player has time to settle before the game starts.
+
+Acceptance Criteria 2: Game is frozen until the delay finishes.
+
+Status: Buggy
+
+Task 1: Doing the necessary research to program the delay.
+
+Estimated time: 2 hours
+
+Status: Alex R (Done)
+
+Task 2: Program Delay Functionality
+
+Estimated time: 2 hours
+
+Status: Alex R (Done)
+
+User story 2: As Caryl, I want one player on the Kinect playing and another player on the controller.
+
+Estimated time: 4 hours
+
+Acceptance Criteria 1: Kinect works with Player one.
+
+Acceptance Criteria 2: Controller works with Player two.
+
+Acceptance Criteria 3: Both Kinect and Controller works together.
+
+Status: Alex R (Done)
+
+Task 1: Getting the Kinect to work with new code.
+
+Estimated time: 2 hours
+
+Status: Alex R (Done)
+
+Task 2: Getting the controller working with the new code.
+
+Estimated time: 1 hour
+
+Status: Alex R (Done)
+
+Task 3: Getting both hardware’s to work together.
+
+Estimated time: 1 hour
+
+Status: Alex R (Done)
+
+---
+
 Story: As Caryl I want hints and instructions at the start of the game so I know how to play
 
 Estimated time: 2hrs
