@@ -1,6 +1,6 @@
 Welcome to the Blueberry wiki!
 
-AdamB Blog - https://adambowes-portfolio.com/
+AdamB Blog - http://www.adambowes-portfolio.com/
 
 AlexR Blog - https://alexrimes93.wordpress.com/ 
 
