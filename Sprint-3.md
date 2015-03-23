@@ -25,3 +25,23 @@ The Definition of Done:
 (*artifacts in this sense are the result of work, e.g. code or art assets).
 
 ----------------------------------------------------------------------
+
+Room Generation Fixed - Conner
+
+Powerup Generation avoid Obstacles - Adam
+
+Infection State More Obvious - Conner
+
+AI Improvement - Conner
+
+Scene Linking on game completion - Adam
+
+Sounds Fixed (Powerup sound & Health Status sounds) - Adam
+
+Speeds more managable - Agents smaller? - Conner
+
+Infection Delay stops agent movement - Alex
+
+Sprites updated to include transparency - Adam
+
+Blueberries persistant & Change sprite - Conner
