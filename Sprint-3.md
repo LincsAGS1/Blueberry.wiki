@@ -28,20 +28,20 @@ The Definition of Done:
 
 Room Generation Fixed - Conner
 
-Powerup Generation avoid Obstacles - Adam
-
 Infection State More Obvious - Conner
 
 AI Improvement - Conner
+
+Speeds more managable - Agents smaller? - Conner
+
+Blueberries persistant & Change sprite - Conner
+
+Powerup Generation avoid Obstacles - Adam
 
 Scene Linking on game completion - Adam
 
 Sounds Fixed (Powerup sound & Health Status sounds) - Adam
 
-Speeds more managable - Agents smaller? - Conner
-
-Infection Delay stops agent movement - Alex
-
 Sprites updated to include transparency - Adam
 
-Blueberries persistant & Change sprite - Conner
+Infection Delay stops agent movement - Alex
