@@ -36,6 +36,8 @@ Speeds more managable - Agents smaller? - Conner
 
 Blueberries persistant & Change sprite - Conner
 
+--
+
 As Carol I want the power ups to to easy to interact with so that I don't get frustrated with the game  
 Estimated Time = 2Hrs  
 * Acceptance Criteria 1 :  Power ups must not spawn on top of objects or players  
@@ -43,11 +45,15 @@ Estimated Time = 2Hrs
 * Acceptance Criteria 3 : Power ups should play a sound effect when picked up  
 Status = Adam - complete  
 
+--
+
 As Carol I want the players to play sounds when hurt so that I know when they are losing health  
 Estimated time = 2Hrs  
 * Acceptance Criteria 1 : Appropriate sounds play to reflect the players health  
 * Acceptance Criteria 2 : All players must make these noises  
 Status = Adam - complete  
+
+--
 
 As carol I want the game to progress to the next level when I finish it so that I can play the entire game  
 Estimated Time = 2Hrs  
@@ -55,11 +61,15 @@ Estimated Time = 2Hrs
 * Acceptance Criteria 2 : The level should only advance when there is only one alive player left  
 Status = Adam - Complete  
 
+--
+
 As Carol I want the game to come with an installer for the Kinect SDK and the Kinect wheels program  
 Estimated Time = 2Hrs  
 * Acceptance Criteria 1 : The installer must run the kinect SDK if it is not installed  
 * Acceptance Criteria 2 : The installer must copy the dll file to the correct folder  
 * Acceptance Criteria 3 : The installer should work under all reasonable conditions  
 Status = Adam - Complete  
+
+--
 
 Infection Delay stops agent movement - Alex
