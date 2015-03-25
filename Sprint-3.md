@@ -87,10 +87,11 @@ Status - Alex
 
 ***
 
+As Tessa, I want the game tested enough to make sure there is minimal to no bugs. 
 
+Estimated Time = 2 hours
+
+Acceptance Criteria 1 : The game has been thoroughly tested to minimise bugs.
+
+Status - Alex - Done
  
-
-Infection Delay stops agent movement - Alex
-
-
-
