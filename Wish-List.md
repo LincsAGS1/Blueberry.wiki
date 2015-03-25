@@ -14,6 +14,7 @@ Story = As a (role), I want (something), so that (benefit)
 https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 ----------------------------------------------------------------------
+----------------------------------------------------------------------
 
 **Jared Pepper - 10 User Stories**
 
@@ -155,6 +156,9 @@ Acceptance Criteria: When all buttons make a sound when selected.  All buttons m
 Status: To do
 
 ----------------------------------------------------------------------
+----------------------------------------------------------------------
+
+
 **Matts**
 
 **User story One**
@@ -278,6 +282,7 @@ Status =ToDo
 
 
 ----------------------------------------------------------------------
+----------------------------------------------------------------------
 
 
 **Connor Slater User Stories**
@@ -380,7 +385,7 @@ Estimated Time = 1hr
 
 Status = ToDo
 
-
+----------------------------------------------------------------------
 ----------------------------------------------------------------------
 
 **Alex Segal User Stories**
@@ -482,6 +487,8 @@ Estimated Time = 2 hours
 
 Status = ToDo 
 
+----------------------------------------------------------------------
+----------------------------------------------------------------------
 
 **Thomas Ellis**
 
@@ -543,11 +550,13 @@ As a Caryl I would expect that the game works the same for people who are have a
 
 Status = ToDo 
 
-
+----------------------------------------------------------------------
 User story 9
 
 As Caryl I want a scoring mechanic so that the game can be played competitively with my friends as well as on my own.
 Status = ToDo 
+
+----------------------------------------------------------------------
 
 User story 10
 
