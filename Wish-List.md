@@ -167,6 +167,7 @@ Acceptance Criteria 1 =
 
 Status =ToDo
 
+----------------------------------------------------------------------
 
 **User story Two**
 
@@ -178,6 +179,7 @@ Acceptance Criteria 1 =
 
 Status =ToDo
 
+----------------------------------------------------------------------
 
 **User story Three**
 
@@ -189,6 +191,7 @@ Acceptance Criteria 1 =
 
 Status =ToDo
 
+----------------------------------------------------------------------
 
 **User story Four**
 
@@ -200,6 +203,7 @@ Acceptance Criteria 1 =
 
 Status =ToDo
 
+----------------------------------------------------------------------
 
 **User story Five**
 
@@ -211,6 +215,7 @@ Acceptance Criteria 1 =
 
 Status =ToDo
 
+----------------------------------------------------------------------
 
 **User story Six**
 
@@ -222,6 +227,7 @@ Acceptance Criteria 1 =
 
 Status =ToDo
 
+----------------------------------------------------------------------
 
 **User story Seven**
 
@@ -233,6 +239,7 @@ Acceptance Criteria 1 =
 
 Status =ToDo
 
+----------------------------------------------------------------------
 
 **User story Eight**
 
@@ -244,6 +251,7 @@ Acceptance Criteria 1 =
 
 Status =ToDo
 
+----------------------------------------------------------------------
 
 **User story Nine**
 
@@ -255,6 +263,7 @@ Acceptance Criteria 1 =
 
 Status =ToDo
 
+----------------------------------------------------------------------
 
 **User story Ten**
 
@@ -281,6 +290,8 @@ Estimated Time = 4hrs
 
 Status = ToDo
 
+----------------------------------------------------------------------
+
 **User Story 2**
 
 As Tessa (player), I would like to be able to play with real people, both co-operatively and competitively, so I can play with my disabled son.
@@ -288,6 +299,8 @@ As Tessa (player), I would like to be able to play with real people, both co-ope
 Estimated Time = 4hrs
 
 Status = ToDo
+
+----------------------------------------------------------------------
 
 **User Story 3**
 
@@ -297,6 +310,8 @@ Estimated Time = 8hrs
 
 Status = ToDo
 
+----------------------------------------------------------------------
+
 **User Story 4**
 
 As Caryl, I want to be equal with any non-disabled people playing the game, so I want intuitive and simple Kinect-based controls, which will let me play on an even footing.
@@ -304,6 +319,8 @@ As Caryl, I want to be equal with any non-disabled people playing the game, so I
 Estimated Time = 4hrs
 
 Status = ToDo
+
+----------------------------------------------------------------------
 
 **User Story 5**
 
@@ -313,6 +330,8 @@ Estimated Time = 1hr
 
 Status = ToDo
 
+----------------------------------------------------------------------
+
 **User Story 6**
 
 As Caryl, I want a fun, cartoony artstyle that is not graphically intensive, this will let me run the game on my laptop and not be put off by poor graphics.
@@ -320,6 +339,8 @@ As Caryl, I want a fun, cartoony artstyle that is not graphically intensive, thi
 Estimated Time = 8hrs
 
 Status = ToDo
+
+----------------------------------------------------------------------
 
 **User Story 7**
 
@@ -329,6 +350,8 @@ Estimated Time = 2hrs
 
 Status = ToDo
 
+----------------------------------------------------------------------
+
 **User Story 8**
 
 As Tessa, I want a child-friendly game that I can let me son play with fear of him being badly influenced by a video game.
@@ -337,6 +360,8 @@ Estimated Time = 2hrs
 
 Status = ToDo
 
+----------------------------------------------------------------------
+
 **User Story 9**
 
 As Tessa, I want a game that is easy and simple to learn, as I am not used to playing video games, this will result in a wider audience being able to play and enjoy the game.
@@ -344,6 +369,8 @@ As Tessa, I want a game that is easy and simple to learn, as I am not used to pl
 Estimated Time = 2hrs
 
 Status = ToDo
+
+----------------------------------------------------------------------
 
 **User Story 10**
 
@@ -366,6 +393,8 @@ Estimated Time = 8 hours
 
 Status = ToDo
 
+----------------------------------------------------------------------
+
 **User Story Two**
 
 As Jonathan I want a gaming experience that offers a great deal of replay-ability, much like the RPG games I enjoy. 
@@ -373,6 +402,8 @@ As Jonathan I want a gaming experience that offers a great deal of replay-abilit
 Estimated Time = 4 hours
 
 Status = ToDo
+
+----------------------------------------------------------------------
 
 **User Story Three**
 
@@ -382,6 +413,8 @@ Estimated Time = 4 hours
 
 Status = ToDo
 
+----------------------------------------------------------------------
+
 **User Story Four**
 
 As Caryl I want a game that I can play with my friends so that I can have a great time gaming socially. 
@@ -389,6 +422,8 @@ As Caryl I want a game that I can play with my friends so that I can have a grea
 Estimated Time = 4 hours
 
 Status = ToDo
+
+----------------------------------------------------------------------
 
 **User Story Five**
 
@@ -398,6 +433,8 @@ Estimated Time = 8 hours
 
 Status = ToDo
 
+----------------------------------------------------------------------
+
 **User Story Six**
 
 As Caryl I want the game to have sound effects that give audible indications of the on-screen action, as I find this makes games easier to play. 
@@ -405,6 +442,8 @@ As Caryl I want the game to have sound effects that give audible indications of 
 Estimated Time = 2 hours
 
 Status = ToDo
+
+----------------------------------------------------------------------
 
 **User Story Seven**
 
@@ -414,6 +453,8 @@ Estimated Time = 8 hours
 
 Status = ToDo
 
+----------------------------------------------------------------------
+
 **User Story Eight**
 
 As Tessa I want a game that offers an alternative input method that doesn’t rely on a controller or other precise hand movements, as this would allow my severely disabled son to play and enjoy himself. 
@@ -422,12 +463,15 @@ Estimated Time = 8 hours
 
 Status = ToDo
 
+----------------------------------------------------------------------
+
 **User Story Nine**
 As Tessa I want a game with clear and simple instructions on how to play so that my son can pick up the game quickly and easily without getting frustrated. 
 
 Estimated Time = 1 hour
 
 Status = ToDo
+
 
 **User Story Ten**
 
