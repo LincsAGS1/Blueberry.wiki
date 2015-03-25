@@ -28,6 +28,10 @@ Acceptance Criteria: All UI Systems have the same graphical design. This include
 
 Status: To do
 
+
+***
+
+
 **User Story 2**
 
 As Jonathan I want a UI system that adds AI to game play to benefit the complexity of the game for different player skill levels.
@@ -37,6 +41,10 @@ Estimated Time of Completion: 4 hours
 Acceptance Criteria:  When a functional option is added to allow NPC's to be added to the game. This involves a simple pair of UI buttons that allows the player to increase/decrease a number on screen displaying how many NPC's will be added game play.
 
 Status:To do
+
+
+***
+
 
 **User Story 3**
 
@@ -48,6 +56,10 @@ Acceptance Criteria: All UI menus are controlled by wheelchair. Thus allowing th
 
 Status: To do
 
+
+***
+
+
 **User Story 4**
 
 As Jonathan I want an option that allows the resolution to be changed to benefit people playing the game on different screens.
@@ -57,6 +69,10 @@ Estimated Time of Completion: 4 hours
 Acceptance Criteria: When a UI system controls the screens resolution. When the resolution of the game can be changed to at least 3 different resolutions.
 
 Status:To do
+
+
+***
+
 
 **User Story 5**
 
@@ -68,6 +84,10 @@ Acceptance Criteria:  When a reliable system is created to change the appearance
 
 Status: To do
 
+
+***
+
+
 **User Story 6**
 
 As Caryl I want a UI system that allows players to change the volume levels to benefit a players needs.
@@ -77,6 +97,10 @@ Estimated Time of Completion: 2 hours.
 Acceptance Criteria:  When a reliable system is created that changes the game volume. This system will involve buttons that increase/decrease the volume of the game.
 
 Status: To do
+
+
+***
+
 
 **User Story 7**
 
@@ -88,6 +112,10 @@ Acceptance Criteria: When a functional pause menu is created. A menu that pause 
 
 Status: To do
 
+
+***
+
+
 **User Story 8**
 
 As Caryl I want a high score table which players can view from the main menu. This will benefit how competitive the game can be.
@@ -98,6 +126,10 @@ Acceptance Criteria: When a high score table is accessible from the main menu. T
 
 Status: To do
 
+
+***
+
+
 **User Story 9**
 
 As Jonathan I want all UI buttons to work appropriately and link players to the correct in-game scene. This will benefit the games ease of navigation and game flow for the player.
@@ -107,6 +139,10 @@ Estimated Time of Completion: 4 hours
 Acceptance Criteria: When all buttons have been tested and link players to correct the game screen.
 
 Status: To do
+
+
+***
+
 
 **User Story 10**
 
