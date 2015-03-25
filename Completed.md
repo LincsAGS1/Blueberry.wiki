@@ -305,6 +305,7 @@ As the client I want little to no menus so that there's little inference with ga
 Estimated time: 1 hour
 
 Acceptance Criteria 1: all the menus have been taken out of the game.
+
 Acceptance Criteria 2: Game still works
 
 
@@ -316,6 +317,7 @@ Story: As Jonathan I want to be able to play on a variety of different levels in
 
 Estimated time: 4 hours (took ~5 hours)
 Acceptance criteria 1: Design a selection of objects that can be used to build four different level environments
+
 Acceptance criteria 2: Create backgrounds for four different levels 
 
 Status: Completed (Alex S)
@@ -359,6 +361,7 @@ As Tess I would like working local co-optional feature so that I can play with m
 Estimated Time: 4 hours
 
 Acceptance Criteria 1: Include a working co-optional feature within the game 
+
 Acceptance Criteria 2: 2nd Player is controlled by the 2nd controller  
 
 Status: Completed though task still to do (Alex R)
