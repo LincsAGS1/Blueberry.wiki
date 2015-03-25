@@ -5,6 +5,9 @@ User Stories from any sprint go below once approved by the group
 Only the Scrum Master should edit this page.
 
 ----------------------------------------------------------------------
+----------------------------------------------------------------------
+
+**Sprint 1**
 
 Story: As Jonathan I want a responsive control system so that I can play the game with my wheelchair.
 
@@ -16,6 +19,7 @@ Acceptance Criteria 2: Player can move around using just the wheelchair
 
 Status: Completed
 
+----------------------------------------------------------------------
 
 Story: As Caryl I want a responsive control system so that I can play the game with my friends who are using controllers.
 
@@ -25,6 +29,7 @@ Acceptance Criteria 1: Game can be played with at least one controller
 
 Status: Completed
 
+----------------------------------------------------------------------
 
 Story: As Tessa I want AI players so that the game can be played without other real players
 
@@ -38,6 +43,7 @@ Acceptance Criteria 3: Player has chance of winning
 
 Status: Completed
 
+----------------------------------------------------------------------
 
 Story: As Jonathan, I would like a lot of fun music tracks to fit the games fun party theme and keep me entertained.
 
@@ -48,6 +54,8 @@ Acceptance Criteria 1: Atleast one music track
 Acceptance Criteria 2: Music fits theme of overall game
 
 Status: Completed
+
+----------------------------------------------------------------------
 
 
 Story: As Jonathan I want pickups inside the game so that the overall game play can be advanced making it more complex and fun. (Sound)
@@ -60,6 +68,8 @@ Acceptance Criteria 2: Sound for when powerups expire
 
 Status: Completed
 
+----------------------------------------------------------------------
+
 
 Story: As Tessa I want a UI system that allows the player to choose the aesthetic look of their in game character. This will benefit the aesthetic feel of the game.
 
@@ -69,6 +79,7 @@ Acceptance Criteria 1: Menu changes player character
 
 Status: Completed
 
+----------------------------------------------------------------------
 
 Story: As Jonathan I want a UI system that adds AI to game play to benefit the complexity of the game for different player skill levels.
 
@@ -77,6 +88,8 @@ Estimated Time: 4 Hours
 Acceptance Criteria 1: Menu activates amount of AI to be used in the game
 
 Status: Completed
+
+----------------------------------------------------------------------
 
 
 Story: As Caryl I want a functional pause menu that will benefit players who want to pause the game.
@@ -91,6 +104,8 @@ Acceptance Criteria 3: Menu can be activated with a wheelchair
 
 Status: Completed
 
+----------------------------------------------------------------------
+
 
 Story: As Jonathan I want pickups inside the game so that the overall game play can be advanced making it more complex and fun. (Art)
 
@@ -102,6 +117,7 @@ Acceptance Criteria 2: Fits in with overall theme for game
 
 Status: Completed
 
+----------------------------------------------------------------------
 
 Story: As Jonathan I want pickups inside the game so that the overall game play can be advanced making it more complex and fun. (Coding)
 
@@ -115,6 +131,7 @@ Acceptance Criteria 3: Removed on pickup
 
 Status: Completed
 
+----------------------------------------------------------------------
 
 Story : As Caryl I want to be able to pass blueberries to enemies so the game is fun and playable
 
@@ -124,6 +141,8 @@ Acceptance Criteria: Blueberry is passed on contact with player.
 
 Status = Matt
 
+----------------------------------------------------------------------
+
 
 Story: As Jonathan I want a health bar so I don't die immediately.
 Estimated Time: 2 Hours
@@ -131,13 +150,15 @@ Acceptance Criteria 1: Health slowly reduces whilst the character is blueberry.
 Acceptance Criteria 2: Player is removed from the game when the players health hits 0.
 Status = Matt
 
+----------------------------------------------------------------------
+
 Story: As Jonathan I want a main menu system to navigate through the game options.
 Estimated Time: 4 Hours
 Acceptance Criteria 1: Can access screen resolution.
 Acceptance Criteria 2: Links to Game Play  and other game options.
 Status = Jared
 
-
+----------------------------------------------------------------------
 
 
 Story: As Jonathan I want multiple backgrounds so that each level looks differently
@@ -150,7 +171,7 @@ Acceptance Criteria 2: Backgrounds fit with overall theme of the game
 
 Status: Tom
 
-
+----------------------------------------------------------------------
 
 Story: As Caryl I want a high score table which players can view from the main menu. This will benefit how competitive the game can be. (Backend)
 
@@ -166,6 +187,8 @@ Acceptance Criteria 4: Ability to clear all highscores
 
 Status: Connor
 
+----------------------------------------------------------------------
+
 
 Story: As Caryl I want a delay when each character catches the virus so that the game can be easily played, allowing a chance to get away after passing the blueberry.
 
@@ -175,7 +198,7 @@ Acceptance Criteria 1: Actually pauses characters movement for specific time
 
 Status: Matt
 
-
+----------------------------------------------------------------------
 
 Story: As Caryl I want a scoring mechanic so that the game can be played competitively with my friends as well as on my own.
 
@@ -189,7 +212,7 @@ Acceptance Criteria 3: Score multiplied when enemy ai turns into blueberry
 
 Status: Connor
 
-
+----------------------------------------------------------------------
 
 Story: As Caryl, I want colourful sprites for enemies that will allow me to see the enemies easily
 
@@ -203,7 +226,7 @@ Acceptance Criteria 3: All 4 directions for each sprite
 
 Status: Alex
 
-
+----------------------------------------------------------------------
 
 Story: As Caryl I want the game to have sound effects that give audible indications of the on-screen action, as I find this makes games easier to play. 
 
@@ -215,6 +238,7 @@ Acceptance Criteria 2: All 8 sounds effects done
 
 Status: Tom
 
+----------------------------------------------------------------------
 
 Story: As Caryl I want navigation of all menus to be controlled by wheelchair movement to benefit the disability of the player.
 
@@ -225,7 +249,7 @@ Acceptance Criteria 1: Menus can be navigated using a wheelchair
 Status: Jared
 
 
-
+----------------------------------------------------------------------
 
 Story: As Caryl I want a high score table which players can view from the main menu. This will benefit how competitive the game can be. (UI)
 
@@ -241,7 +265,7 @@ Acceptance Criteria 4: Ability to go back to main menu
 
 Status: Jared
 
----------------------------
+----------------------------------------------------------------------
 
 Story: As Caryl I want to be be able to see a health bar
 
@@ -250,6 +274,8 @@ Estimated Time: 2 Hours
 Acceptance Criteria 1: Visible, working health bar
 
 Status: Jared
+
+----------------------------------------------------------------------
 
 Story: As Jonathan I want a variety aesthetic looks of the character to be seen in game play.
 
@@ -261,8 +287,9 @@ Acceptance Criteria 1:These Aesthetic appearances can be selected from the menu.
 
 Status: Jared
 
+----------------------------------------------------------------------
+----------------------------------------------------------------------
 
-------------------------------
 
 *Sprint 2*
 
