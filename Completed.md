@@ -523,15 +523,6 @@ Status: Completed (Tom)
 
 Ready Story: As Carol I want the game’s levels to be different every time I play so that the game has more variety across multiple playthroughs.
 
-Task: Randomly Generate Agent Positions in the Levels
-
-Acceptance Criteria 1: Place the AI at random locations
-
-Acceptance Criteria 2: AI locations cannot overlap existing Game Objects
-
-Acceptance Criteria 3: All agents should face the center of the map at the start of the game.
-
-Estimated Time: 4hrs
 
 Task: Randomly Generate Objects in any given room, with toggles for random rotation & placement near a wall.
 
@@ -547,6 +538,10 @@ Estimated Time: 4hrs
 
 Status: Conner W (Done)
 
+
+***
+
+
 Ready Story: As Carol I want an obvious display of any enemies that are permanently blueberries so that I know what enemies should be avoided.
 
 Acceptance Criteria 1: The Images of any agent should be replaced by a blueberry if they have become a blueberry.
@@ -559,6 +554,10 @@ Status: Conner W (Done)
 
 
 ***
+
+***
+
+**Sprint 3**
 
 As Carol I want the power ups to to easy to interact with so that I don't get frustrated with the game
 
