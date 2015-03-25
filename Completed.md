@@ -145,17 +145,25 @@ Status = Matt
 
 
 Story: As Jonathan I want a health bar so I don't die immediately.
+
 Estimated Time: 2 Hours
+
 Acceptance Criteria 1: Health slowly reduces whilst the character is blueberry.
+
 Acceptance Criteria 2: Player is removed from the game when the players health hits 0.
+
 Status = Matt
 
 ----------------------------------------------------------------------
 
 Story: As Jonathan I want a main menu system to navigate through the game options.
+
 Estimated Time: 4 Hours
+
 Acceptance Criteria 1: Can access screen resolution.
+
 Acceptance Criteria 2: Links to Game Play  and other game options.
+
 Status = Jared
 
 ----------------------------------------------------------------------
@@ -300,7 +308,10 @@ Estimated time: 1 hour
 Acceptance Criteria 1: all the menus have been taken out of the game.
 Acceptance Criteria 2: Game still works
 
+
 Status:Completed (Alex R)
+
+----------------------------------------------------------------------
 
 Story: As Jonathan I want to be able to play on a variety of different levels in order that the game-play stays fresh
 
@@ -310,6 +321,8 @@ Acceptance criteria 2: Create backgrounds for four different levels
 
 Status: Completed (Alex S)
 
+----------------------------------------------------------------------
+
 Story: As Caryl I want a visually distinct player sprite so that I can easily identify my character in game
 
 Estimated time: 1 hour
@@ -318,6 +331,7 @@ Acceptance criteria 2: Must fit with the 'toy' theme of the game
 
 Status: Completed (Alex S)
 
+----------------------------------------------------------------------
 
 Story: As Caryl I want to be able to hear in game sounds so the the player can tell when their taking damage
 
@@ -329,7 +343,7 @@ Acceptance Criteria 2: All player sound effects play when the player health gets
 
 Status: Completed Tom
 
-
+----------------------------------------------------------------------
 
 Story: As Caryl I want to play a well thought out, collaborated game that works how it was intended too.
 
@@ -339,6 +353,7 @@ Acceptance Criteria 1: All features are collaborated together from all group mem
 
 Status:Completed (Conner)
 
+----------------------------------------------------------------------
 
 As Tess I would like working local co-optional feature so that I can play with my son
 
@@ -348,6 +363,8 @@ Acceptance Criteria 1: Include a working co-optional feature within the game
 Acceptance Criteria 2: 2nd Player is controlled by the 2nd controller  
 
 Status: Completed though task still to do (Alex R)
+
+----------------------------------------------------------------------
 
 tory: As Caryl I want all sound to be placed into the project so that they can be at hand when creating the code
 
@@ -359,7 +376,7 @@ time taken: 1 hour
 
 Status: Completed (Tom)
 
-
+----------------------------------------------------------------------
 
 as Jonathan I would like the AI functionality to be improved so that it works within the game.
 
@@ -369,7 +386,7 @@ Acceptance Criteria 1: the AI works as intended
 
 Status: Completed (Conner)
 
-
+----------------------------------------------------------------------
 
 Story: As Jonathan I'd like the AI to be challenging to give a more greater feeling of game play
 
@@ -379,6 +396,7 @@ Acceptance Criteria 1: more advanced AI from the work stage
 
 Status: Completed (Conner)
 
+----------------------------------------------------------------------
 
 As the developer I want the project updated so that the game work when everything gets pulled into one Estimated Time: 4 hours
 
@@ -388,6 +406,7 @@ Acceptance Criteria 2: the game still works after merging
 
 status: Completed (Connor)
 
+----------------------------------------------------------------------
 
 As Johnathan I want the AI to have separate health bars to indicate who’s the biggest threat
 
@@ -403,33 +422,47 @@ Acceptance Criteria 4: Acceptable UI
 
 status: Completed (Connor)
 
-
+----------------------------------------------------------------------
 
 Story: As Jonathan I want overlays that display important information such as health, score and time so that I can easily see vital statistics at all times
 
 Estimated time: 1 hour
+
 Acceptance criteria 1: Overlay is big enough that information is clearly displayed, and small enough that it doesn’t cover a massive portion of the screen
+
 Acceptance criteria 2: Fits with the aesthetic of the game
+
 Acceptance criteria 3: Determine the most appropriate font to use across the game
 
 Status: Completed (Alex S)
 
+----------------------------------------------------------------------
 
 Story: As Caryl I want an attractive and inviting splash screen as it will make the game appear more professional
 
 Estimated time: 1 hour
+
 Acceptance criteria 1: Splash screen fits with the theme of the game
+
 Acceptance criteria 2: Features an appropriate logo
 
 Status: Completed (Alex S)
 
+----------------------------------------------------------------------
+
 Story: As Caryl I want the wide range of powerups to aesthetically fit with the rest of the game
- Estimated time: 2 hours
+
+Estimated time: 2 hours
+
 Acceptance criteria 1: All powerups are roughly the same size
+
 Acceptance criteria 2: All powerups are visually appropriate
+
 Acceptance criteria 3: Add new powerups and select the best choices from original ones
 
 Status: Completed (Alex S)
+
+----------------------------------------------------------------------
 
 As Caryl I want to be able to save my high-score so that I can show it off to my friends
 
@@ -439,6 +472,7 @@ Acceptance Criteria 1: The high-score gets saved into a separate file.
 
 Status: Completed (Alex R)
 
+----------------------------------------------------------------------
 
 Story: As the developer I want to have a sound effect for any new implemented power up to add to the game play. 
 
@@ -449,6 +483,8 @@ Acceptance Criteria 1: added sound effect for new implemented power ups
 Time taken: 1 hour
 
 Status: Completed (Tom)
+
+----------------------------------------------------------------------
 
 Story: As Caryl I want to be able to hear game sounds for when I win, beat a highscore and lose to give me a more competitive feeling
 
@@ -463,6 +499,8 @@ Acceptance Criteria 3: A sound for when he player beat/make an high score
 Time taken: 3 hours
 
 Status: Completed (Tom)
+
+----------------------------------------------------------------------
 
 story: As Johnathan I want a more fleshed out music selection to cater to different  music tastes 
 
