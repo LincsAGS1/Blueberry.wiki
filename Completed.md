@@ -298,8 +298,7 @@ Status: Jared
 ----------------------------------------------------------------------
 ----------------------------------------------------------------------
 
-
-*Sprint 2*
+**Sprint 2**
 
 As the client I want little to no menus so that there's little inference with game-play
 
