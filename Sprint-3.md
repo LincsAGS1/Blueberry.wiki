@@ -72,4 +72,16 @@ Status = Adam - Complete
 
 --
 
+As Carol, I want a blue tint on the screen to signify that players are blueberries.
+
+Estimated Time = 2 Hours 
+
+Acceptance Criteria 1 : 
+
+
+ 
+
 Infection Delay stops agent movement - Alex
+
+
+
