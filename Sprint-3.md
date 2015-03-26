@@ -136,5 +136,5 @@ Acceptance Criteria 2: List bugs in detail.
 
 Acceptance Criteria 3: List issues you have with the game.
 
-Status: Reece - <Accepted>
+Status: Reece - Done
 
