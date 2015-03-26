@@ -84,6 +84,18 @@ Acceptance Criteria 3 : Gradually becomes denser the less health the players hav
 
 Status - Alex
 
+Task 1: Research on how to make transparent textures in Unity 2D for tint.
+
+Estimated time = 2 hours 
+
+Status = Done
+
+Task 2: Implement transparent textures in Unity 2D for tint. 
+
+Estimated time = 2 hours 
+
+Status = Done
+
 
 ***
 
