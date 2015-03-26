@@ -82,7 +82,7 @@ Estimated Time = 4 Hours
 
 * Acceptance Criteria 3 : Gradually becomes denser the less health the players have.
 
-* Status - Alex
+* Status - Alex - Done
 
 * Task 1: Research on how to make transparent textures in Unity 2D for tint.
 
