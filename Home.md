@@ -4,9 +4,9 @@ AdamB Blog - http://www.adambowes-portfolio.com/
 
 AlexR Blog - https://alexrimes93.wordpress.com/ 
 
-ConnerW Blog - https://adventuresingamedevelopment.wordpress.com/  
+ConnerW Blog - https://adventuresingamedevelopment.wordpress.com/    
 
-Reece - https://reececooke.wordpress.com
+Reece - https://reececooke.wordpress.com/    
 ---
 
 AlexS Blog - https://wreckageuk.wordpress.com/  
