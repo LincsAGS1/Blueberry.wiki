@@ -119,3 +119,22 @@ Estimated Time = 2 hours
 * Estimated Time = 1 hour
 
 * Status = The Power ups do not spawn inside any other game object. Aka Desk, Chair, Bed, Wardrobe. However, the power ups themselves does not work and the player can only pick them as it currently stands.  
+
+
+
+***
+
+
+
+As Caryl I want the game to be free of bugs so I can have a smooth experience while playing the game.
+
+Estimated Time: 8 hours.
+
+Acceptance Criteria 1: List bugs as they appear.
+
+Acceptance Criteria 2: List bugs in detail.
+
+Acceptance Criteria 3: List issues you have with the game.
+
+Status: Reece - <Accepted>
+
