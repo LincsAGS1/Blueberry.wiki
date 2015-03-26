@@ -563,3 +563,17 @@ Status = ToDo
 As a Tessa I would expect that the game has co-cooperatively option so that I could play with my son.
 
 Status = ToDo 
+
+
+
+As Caryl I want the game to be free of bugs so I can have a smooth experience while playing the game.
+
+Estimated Time: 8 hours.
+
+Acceptance Criteria 1: List bugs as they appear.
+
+Acceptance Criteria 2: List bugs in detail.
+
+Acceptance Criteria 3: List issues you have with the game.
+
+Status: \<Accepted\>
