@@ -76,11 +76,11 @@ As Carol, I want a blue tint on the screen to signify that players are infected.
 
 Estimated Time = 4 Hours 
 
-Acceptance Criteria 1 : Player 1 has a blue tint on a side of the screen when infected.
+* Acceptance Criteria 1 : Player 1 has a blue tint on a side of the screen when infected.
 
-Acceptance Criteria 2 : Player 2 has a blue tint on a side of the screen when infected 
+* Acceptance Criteria 2 : Player 2 has a blue tint on a side of the screen when infected 
 
-Acceptance Criteria 3 : Gradually becomes denser the less health the players have.
+* Acceptance Criteria 3 : Gradually becomes denser the less health the players have.
 
 Status - Alex
 
