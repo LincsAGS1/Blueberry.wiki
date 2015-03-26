@@ -82,19 +82,19 @@ Estimated Time = 4 Hours
 
 * Acceptance Criteria 3 : Gradually becomes denser the less health the players have.
 
-Status - Alex
+* Status - Alex
 
-Task 1: Research on how to make transparent textures in Unity 2D for tint.
+* Task 1: Research on how to make transparent textures in Unity 2D for tint.
 
-Estimated time = 2 hours 
+* Estimated time = 2 hours 
 
-Status = Done
+* Status = Done
 
-Task 2: Implement transparent textures in Unity 2D for tint. 
+* Task 2: Implement transparent textures in Unity 2D for tint. 
 
-Estimated time = 2 hours 
+* Estimated time = 2 hours 
 
-Status = Done
+* Status = Done
 
 
 ***
@@ -103,19 +103,19 @@ As Tessa, I want the game tested enough to make sure there is minimal to no bugs
 
 Estimated Time = 2 hours
 
-Acceptance Criteria 1 : The game has been thoroughly tested to minimise bugs.
+* Acceptance Criteria 1 : The game has been thoroughly tested to minimise bugs.
 
-Status - Alex - Done
+* Status - Alex - Done
 
-Task 1: Bug Testing for room generation.
+* Task 1: Bug Testing for room generation.
 
-Estimated Time = 1 hour 
+* Estimated Time = 1 hour 
 
-Status = Sometimes the room objects spawn in that can make it so the player can't get out of an area or it takes considerable amount of effort to become free again. Other times the AI gets trapped down between objects and can't get out. 
+* Status = Sometimes the room objects spawn in that can make it so the player can't get out of an area or it takes considerable amount of effort to become free again. Other times the AI gets trapped down between objects and can't get out. 
 
 
-Task 2: Testing if Power ups work and not spawn in other game objects. 
+* Task 2: Testing if Power ups work and not spawn in other game objects. 
 
-Estimated Time = 1 hour
+* Estimated Time = 1 hour
 
-Status = The Power ups do not spawn inside any other game object. Aka Desk, Chair, Bed, Wardrobe. However, the power ups themselves does not work and the player can only pick them as it currently stands.  
+* Status = The Power ups do not spawn inside any other game object. Aka Desk, Chair, Bed, Wardrobe. However, the power ups themselves does not work and the player can only pick them as it currently stands.  
