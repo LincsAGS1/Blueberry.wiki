@@ -87,11 +87,23 @@ Status - Alex
 
 ***
 
-As Tessa, I want the game tested enough to make sure there is minimal to no bugs. 
+As Tessa, I want the game tested enough to make sure there is minimal to no bugs.
 
 Estimated Time = 2 hours
 
 Acceptance Criteria 1 : The game has been thoroughly tested to minimise bugs.
 
 Status - Alex - Done
- 
+
+Task 1: Bug Testing for room generation.
+
+Estimated Time = 1 hour 
+
+Status = Sometimes the room objects spawn in that can make it so the player can't get out of an area or it takes considerable amount of effort to become free again. Other times the AI gets trapped down between objects and can't get out. 
+
+
+Task 2: Testing if Power ups work and not spawn in other game objects. 
+
+Estimated Time = 1 hour
+
+Status = The Power ups do not spawn inside any other game object. Aka Desk, Chair, Bed, Wardrobe. However, the power ups themselves does not work and the player can only pick them as it currently stands.  
