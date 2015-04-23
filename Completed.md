@@ -613,3 +613,102 @@ Acceptance Criteria 2 : The installer must copy the dll file to the correct fold
 Acceptance Criteria 3 : The installer should work under all reasonable conditions
 
 Status = Adam - Complete
+
+
+***
+
+As Carol I want both players to have a score tracked so i can tell who won in the end
+Estimated Time: 4Hrs
+
+Acceptance Criteria 1: The scores must carry over between levels
+
+Acceptance Criteria 2: The score must increase while not infected
+
+Acceptance Criteria 3: The winner should be displayed at the end
+
+Status: Adam - Complete
+
+***
+
+
+As carol I want the game to work correctly so that I can enjoy the game
+
+Estimated Time: 2Hrs
+
+Acceptance Criteria 1: Sound works in all levels
+
+Acceptance Criteria 2: Health tint works on all levels
+
+Acceptance Criteria 3: the player should advance to the next level when both players have lost
+
+Status: Adam - Complete
+
+
+***
+
+As Carol I want the AI stay out of the corners so that the game doesn't become boring
+
+Estimated Time: 2Hrs
+
+Acceptance Criteria 1: The AI should only react to near by threats
+
+Acceptance Criteria 2: The AI should roam when not threatened
+
+Status: Adam - Complete
+
+
+***
+User Story: As Tessa, I want the game tested enough to make sure there is minimal to no bugs.
+
+Estimated time = Epic
+
+Acceptance Criteria 1 : The game has been thoroughly tested to minimize bugs.
+
+Acceptance Criteria 2 : Report the bugs in order to fix.
+
+Status – Alex – Done
+
+Task 1: Tested the other levels generation of objects spawning.
+Estimated time = 1 hour
+Status = The Bedroom, Garden and Living room levels all load up fine and their objects spawns in fine and without collisions. However, when trying to load up and test the kitchen level, Unity crashes every time.
+
+Task 2: Tested to see if when both players die, the game moves onto the next level.
+Estimated time = 1 hour
+Status = Done
+
+Task 3: Tested to see when the AI gets the virus and turns into a blueberry in all levels.
+Estimated time = 1 hour
+Status = Done
+
+Task 4: Tested to see if the blue tint works on both players in all levels.
+Estimated time = 1 hour
+Status = Done
+
+
+***
+
+User story 2: As Tessa, I want the bugs found within the game to be fixed.
+
+Estimated time = Epic
+
+Acceptance criteria 1 : Fix the bugs within the game.
+
+Status – Alex – Done
+
+Task 1 : Change the sprites sizes and rotated them in order for the agents to move around the level freely.
+Estimated time: 1 hour
+Status = Done – Made the chair rotated differently on every start up of the game. Rotated the bed so that there is more space for the agents to move around the level and won’t get trapped behind objects.
+
+Task 2:  Reworked the spawn script.
+Estimated time = 1 hour
+Status = Done – The levels are more accessible with the random generation and objects will no longer get in the way.
+
+Task 3: Added Player 2 to the spawn script.
+Estimated time = 2 hours
+Status = Done – Player 2 now spawns with player 1 in each level.
+
+
+
+***
+
+
