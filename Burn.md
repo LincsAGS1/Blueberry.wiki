@@ -17,3 +17,9 @@ Week 2 = 40 hours
 Week 3 = 0 hours
 
 **Sprint 3**
+
+Week 1 = 120 - 40 = 80 Hours remain
+
+Week 2 = 80 - 24 = 56 Hours remain
+
+Week 3 = 56 - 40 = 16 Hours remain
